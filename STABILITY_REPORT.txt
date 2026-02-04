@@ -1,0 +1,16 @@
+STABILITY ANALYSIS REPORT (V10)
+========================================
+Agreement: 0.8121
+Kappa: 0.6903
+
+Comparison Matrix (Hybrid vs Centroid):
+              precision    recall  f1-score   support
+
+         عام       0.60      1.00      0.75        15
+       داخلي       0.70      1.00      0.83        43
+         سري       1.00      0.69      0.82        91
+     سري_جدا       0.00      0.00      0.00         0
+
+   micro avg       0.81      0.81      0.81       149
+   macro avg       0.58      0.67      0.60       149
+weighted avg       0.87      0.81      0.81       149

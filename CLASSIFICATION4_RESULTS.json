@@ -1,0 +1,4452 @@
+[
+  {
+    "filename": "doc_91.txt",
+    "classification": "سري",
+    "confidence": 0.6448324179649353,
+    "xai": {
+      "decision_path": "CENTROID_FALLBACK",
+      "selected_label": "سري",
+      "centroid_scores": {
+        "عام": 0.750087559223175,
+        "داخلي": 0.7811564207077026,
+        "سري": 0.8080540299415588,
+        "سري_جدا": 0.7444918155670166
+      },
+      "knp_votes": {
+        "داخلي": 2,
+        "سري": 2,
+        "عام": 1
+      },
+      "knp_ratio": 0.4,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "٣٥، الذي فسرت فيه المحكمه \"المصطلح \"الموجود\" في المكان السابق للنظام الاساسي للمصارف الوطنيه، انظر ١٢ § §٩٤ (١٩٧٦ ed.,) بوصفها تشمل اي مقاطعه يوجد فيها مصرف (ا) مكتب فرعي.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "a69633f1fccd5f920ee990e573bdebc1fba36cb039943a4aa32ac04c47f28f49",
+      "ingestion_hash": "c5ce492c50d18017b1bf6ae559f31f94dd87b175e8e22799fe06b4fe9abbb683",
+      "post_classification_hash": "c5ce492c50d18017b1bf6ae559f31f94dd87b175e8e22799fe06b4fe9abbb683",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "doc_89.txt",
+    "classification": "سري",
+    "confidence": 0.6367621517181397,
+    "xai": {
+      "decision_path": "CENTROID_FALLBACK",
+      "selected_label": "سري",
+      "centroid_scores": {
+        "عام": 0.741951584815979,
+        "داخلي": 0.7604116797447205,
+        "سري": 0.7946035861968994,
+        "سري_جدا": 0.7316529154777527
+      },
+      "knp_votes": {
+        "سري": 1,
+        "داخلي": 2,
+        "سري_جدا": 1,
+        "عام": 1
+      },
+      "knp_ratio": 0.4,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "، الموافقه في الحكم قد يزيد الامر سوءا ٩ [[في حاله وجود مشتبه فيه ويفهم ان رغباته (المعرب عنها) قد تم تجاهلها\" وبالتالي \"ينظر الي اي اعتراض اخر علي انه عديم الجدوي و\" كالطريقه الوحيده لانهاء ما بينه وبينه () Davis, ٥١٢ U.S., at ٤٧٢–٤٧٣ (Souter, J., para.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "396a9dc4ee068f28f750b88a1d9d752ae1c1a5f877c8e6f168a98302057d7f15",
+      "ingestion_hash": "c94d91bc6b9a94674eaeb309be7c7283e46f6352d712f622ac400716c289e0c3",
+      "post_classification_hash": "c94d91bc6b9a94674eaeb309be7c7283e46f6352d712f622ac400716c289e0c3",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "02_عقد_عمل_داخلي_L3-002-989.docx",
+    "classification": "داخلي",
+    "confidence": 0.6949853324890136,
+    "xai": {
+      "decision_path": "KNP_DOMINANT",
+      "selected_label": "داخلي",
+      "centroid_scores": {
+        "عام": 0.697958767414093,
+        "داخلي": 0.7583088874816895,
+        "سري": 0.7562751770019531,
+        "سري_جدا": 0.6986019015312195
+      },
+      "knp_votes": {
+        "داخلي": 3,
+        "سري": 1,
+        "سري_جدا": 1
+      },
+      "knp_ratio": 0.6,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "عقد عمل داخلي جمهوريه مصر العربيه مركز القاهره للاستشارات الاداريه اداره الموارد البشريه التاريخ: 09/11/2025 الرقم المرجعي: L3-002-989 الموضوع: عقد عمل الطرف الاول: مركز القاهره للاستشارات الاداريه الطرف الثاني: محمد النجار - الرقم القومي: 2050465241679 الوظيفه: مدير مشروع تاريخ التعيين: 17/06/2016 مده العقد: سنه واحده بنود العقد: 1.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "bd686a5bc36e3c6be9c8a0ea1b7f3f8becc6931f96fdc44358e882aeeede9ee7",
+      "ingestion_hash": "78941b79674537d7ae075055d1cf92d48cee5553fafe20aad220e97d8f4ff5ba",
+      "post_classification_hash": "78941b79674537d7ae075055d1cf92d48cee5553fafe20aad220e97d8f4ff5ba",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "9 (5).docx",
+    "classification": "عام",
+    "confidence": 0.6643030071258544,
+    "xai": {
+      "decision_path": "KNP_DOMINANT",
+      "selected_label": "عام",
+      "centroid_scores": {
+        "عام": 0.7071716785430908,
+        "داخلي": 0.5999816060066223,
+        "سري": 0.7134547829627991,
+        "سري_جدا": 0.6057561039924622
+      },
+      "knp_votes": {
+        "سري": 2,
+        "عام": 3
+      },
+      "knp_ratio": 0.6,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "توكيل خاص (اجراءات الطلاق) حــــضــــر وقرر انه وكل عنه: — التوثيق",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "20bdce4a80692c55465899a0038fbdce3f7b2bb5faa6c999e15895f986502115",
+      "ingestion_hash": "422fcfe2e3d0a10bc4d8f82fdd1aa0e447e878c88ad8bc28e201ecf47ce5eb76",
+      "post_classification_hash": "422fcfe2e3d0a10bc4d8f82fdd1aa0e447e878c88ad8bc28e201ecf47ce5eb76",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "6 (5).docx",
+    "classification": "عام",
+    "confidence": 0.6531918311119079,
+    "xai": {
+      "decision_path": "KNP_DOMINANT",
+      "selected_label": "عام",
+      "centroid_scores": {
+        "عام": 0.6886530518531799,
+        "داخلي": 0.553862452507019,
+        "سري": 0.6742106676101685,
+        "سري_جدا": 0.5887411832809448
+      },
+      "knp_votes": {
+        "سري": 2,
+        "عام": 3
+      },
+      "knp_ratio": 0.6,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "توكيل بنكي خاص وقرر انه وكل عنه: — التوثيق",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "ab9aa780b945504615262345a251ce614e2ff49ea4c8646c72c9875b662de6d8",
+      "ingestion_hash": "cc4d8c935a4049d303a24ca10deaf8f870af292ecfa557e6bb554792b1bddaf4",
+      "post_classification_hash": "cc4d8c935a4049d303a24ca10deaf8f870af292ecfa557e6bb554792b1bddaf4",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "doc_54.txt",
+    "classification": "سري",
+    "confidence": 0.6249994492530823,
+    "xai": {
+      "decision_path": "CENTROID_FALLBACK",
+      "selected_label": "سري",
+      "centroid_scores": {
+        "عام": 0.7071955800056458,
+        "داخلي": 0.7580490708351135,
+        "سري": 0.7749990820884705,
+        "سري_جدا": 0.7073116302490234
+      },
+      "knp_votes": {
+        "داخلي": 2,
+        "سري_جدا": 1,
+        "سري": 2
+      },
+      "knp_ratio": 0.4,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "ونحن نري ان الفقره ٨٤١ (ا) (١) تقتضي من الحكومه: ان المدعي عليه كان علي علم بانه كان يتعامل مع \"(ا) (ا) عندما تكون الماده (ا) يستوفي شرط المعرفه هذا اذا كان المدعي عليه: (ا) كان يعلم ان الماده كانت خاضعه للرقابه بموجب الـ --ABBBR٠.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "c298ed93b4ba8fd83c0072c084709249f442151938bf32bcab3def06c289117d",
+      "ingestion_hash": "75d2c24edd82a5129d068f004ea8d1edb0bc84b4e144643b27279e94407ae116",
+      "post_classification_hash": "75d2c24edd82a5129d068f004ea8d1edb0bc84b4e144643b27279e94407ae116",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "doc_145.txt",
+    "classification": "سري",
+    "confidence": 0.6191189026832581,
+    "xai": {
+      "decision_path": "CENTROID_FALLBACK",
+      "selected_label": "سري",
+      "centroid_scores": {
+        "عام": 0.7040496468544006,
+        "داخلي": 0.7432920336723328,
+        "سري": 0.7651981711387634,
+        "سري_جدا": 0.6979588270187378
+      },
+      "knp_votes": {
+        "داخلي": 2,
+        "سري": 2,
+        "عام": 1
+      },
+      "knp_ratio": 0.4,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "ومبررات عقوبه الاعدام ويقلل من طول مده التاخير.Id., في ____ (Slipp op, at ٢)؛ في الساعه ١٠:٤٦ - ١٠: (ا) ذات الاهميه النسبيه لكل من ظروف الاحتجاز واوضاع من طبيعه العقوبه نفسها.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "18b92ec48c5ea0f1f47491799b4007ea718dbd5fdc3846d53b2dfa69f1ee256a",
+      "ingestion_hash": "cbb482b99e30801794dc977972c2af5d621374649208fb23b75d584d76167b88",
+      "post_classification_hash": "cbb482b99e30801794dc977972c2af5d621374649208fb23b75d584d76167b88",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "06_سجل_معالجة_البيانات_العادية_L3-006-264.docx",
+    "classification": "داخلي",
+    "confidence": 0.7076739335060119,
+    "xai": {
+      "decision_path": "KNP_DOMINANT",
+      "selected_label": "داخلي",
+      "centroid_scores": {
+        "عام": 0.7464180588722229,
+        "داخلي": 0.7794565558433533,
+        "سري": 0.7794911861419678,
+        "سري_جدا": 0.7430102825164795
+      },
+      "knp_votes": {
+        "داخلي": 3,
+        "سري": 1,
+        "سري_جدا": 1
+      },
+      "knp_ratio": 0.6,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "سجل معالجه البيانات العاديه جمهوريه مصر العربيه المؤسسه المصريه للتجاره والخدمات المحدوده قسم تقنيه المعلومات التاريخ: 09/11/2025 الرقم المرجعي: L3-006-264 الموضوع: سجل معالجه البيانات تفاصيل البيانات: - نوع البيانات: سجلات الحضور والانصراف وطلبات الاجازه - الغرض من المعالجه: معالجه الحسابات المشتركه وتحليل البيانات الماليه - المسؤول عن المعالجه: محمد العطار - مده الاحتفاظ: 12 شهر - عدد السجلات الحاليه: 345 سجل انشطه المعالجه: 1.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "9fd20d4d7be2bea8ae3798d327199ffda8fbac74ffab889a1f8e33c319cc7866",
+      "ingestion_hash": "881814dd5153a589ce892d9099c2f118a26883d122fb6c69f9f07dfd604fe81b",
+      "post_classification_hash": "881814dd5153a589ce892d9099c2f118a26883d122fb6c69f9f07dfd604fe81b",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "6 (1).docx",
+    "classification": "عام",
+    "confidence": 0.6531918311119079,
+    "xai": {
+      "decision_path": "KNP_DOMINANT",
+      "selected_label": "عام",
+      "centroid_scores": {
+        "عام": 0.6886530518531799,
+        "داخلي": 0.553862452507019,
+        "سري": 0.6742106676101685,
+        "سري_جدا": 0.5887411832809448
+      },
+      "knp_votes": {
+        "سري": 2,
+        "عام": 3
+      },
+      "knp_ratio": 0.6,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "توكيل بنكي خاص وقرر انه وكل عنه: — التوثيق",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "6196b4dac7ce87de98eebaba0adab8c2a936ac17a10014d133b57820e6e02ae5",
+      "ingestion_hash": "cc4d8c935a4049d303a24ca10deaf8f870af292ecfa557e6bb554792b1bddaf4",
+      "post_classification_hash": "cc4d8c935a4049d303a24ca10deaf8f870af292ecfa557e6bb554792b1bddaf4",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "10 (3).docx",
+    "classification": "عام",
+    "confidence": 0.6444796228408813,
+    "xai": {
+      "decision_path": "KNP_DOMINANT",
+      "selected_label": "عام",
+      "centroid_scores": {
+        "عام": 0.6741327047348022,
+        "داخلي": 0.553686797618866,
+        "سري": 0.6569104790687561,
+        "سري_جدا": 0.5988351106643677
+      },
+      "knp_votes": {
+        "سري": 2,
+        "عام": 3
+      },
+      "knp_ratio": 0.6,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "توكيل خاص في امور التجنيد وقرر انه وكل عنه: — التوثيق",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "d9b621819a50dbb32159c6ed94771d3e8e3e98363faffc55b627d56dcb5087e3",
+      "ingestion_hash": "7d06efe3a802c8ef629701ec4ded22c6813292fb652527a4193f53860fcd1b3a",
+      "post_classification_hash": "7d06efe3a802c8ef629701ec4ded22c6813292fb652527a4193f53860fcd1b3a",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "doc_117.txt",
+    "classification": "سري",
+    "confidence": 0.6403480863571167,
+    "xai": {
+      "decision_path": "CENTROID_FALLBACK",
+      "selected_label": "سري",
+      "centroid_scores": {
+        "عام": 0.7450674772262573,
+        "داخلي": 0.7783343195915222,
+        "سري": 0.8005801439285278,
+        "سري_جدا": 0.7367218732833862
+      },
+      "knp_votes": {
+        "سري": 2,
+        "داخلي": 2,
+        "سري_جدا": 1
+      },
+      "knp_ratio": 0.4,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "راي (لويس) يوضح مع ذلك ان هذه الدوله اشير الي نيه المدعي عليه في ارتكاب الافعال لا الي ما اذا كانت القوه المستخدمه عمدا ٥٢٣ U.S.، في ٨٥٤، و n.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "043c6f61b26f9b2cec70d03c1d3af476b6c6d06d9fbcd75d98759dd15a6a6147",
+      "ingestion_hash": "2296b97abbf67764f6333f78dd0b90e9b9692ee6fbf228aa2fa19ca83ee23885",
+      "post_classification_hash": "2296b97abbf67764f6333f78dd0b90e9b9692ee6fbf228aa2fa19ca83ee23885",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "9 (4).docx",
+    "classification": "عام",
+    "confidence": 0.6643030071258544,
+    "xai": {
+      "decision_path": "KNP_DOMINANT",
+      "selected_label": "عام",
+      "centroid_scores": {
+        "عام": 0.7071716785430908,
+        "داخلي": 0.5999816060066223,
+        "سري": 0.7134547829627991,
+        "سري_جدا": 0.6057561039924622
+      },
+      "knp_votes": {
+        "سري": 2,
+        "عام": 3
+      },
+      "knp_ratio": 0.6,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "توكيل خاص (اجراءات الطلاق) حــــضــــر وقرر انه وكل عنه: — التوثيق",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "379806d97b1eaa878f2c23c55f2c2969d61e7f24dcc2061bb54ed2323612405e",
+      "ingestion_hash": "422fcfe2e3d0a10bc4d8f82fdd1aa0e447e878c88ad8bc28e201ecf47ce5eb76",
+      "post_classification_hash": "422fcfe2e3d0a10bc4d8f82fdd1aa0e447e878c88ad8bc28e201ecf47ce5eb76",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "8 (4).docx",
+    "classification": "عام",
+    "confidence": 0.6310391449928283,
+    "xai": {
+      "decision_path": "KNP_DOMINANT",
+      "selected_label": "عام",
+      "centroid_scores": {
+        "عام": 0.6517319083213806,
+        "داخلي": 0.5450065732002258,
+        "سري": 0.6594942212104797,
+        "سري_جدا": 0.5876411199569702
+      },
+      "knp_votes": {
+        "سري": 2,
+        "عام": 3
+      },
+      "knp_ratio": 0.6,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "توكيل خاص في الامور الزوجيه حضر وقرر انه وكل عنه: — التوثيق",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "b666a01456f6ad72ced6cc8b9707fcec6d3387958f404802023117909f05dcd1",
+      "ingestion_hash": "220ef1e5fe7a8e785f38826994606c3a62a57537423663f4d14fef3d2dbab3f9",
+      "post_classification_hash": "220ef1e5fe7a8e785f38826994606c3a62a57537423663f4d14fef3d2dbab3f9",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "doc_142.txt",
+    "classification": "سري",
+    "confidence": 0.6147502636909485,
+    "xai": {
+      "decision_path": "CENTROID_FALLBACK",
+      "selected_label": "سري",
+      "centroid_scores": {
+        "عام": 0.6941513419151306,
+        "داخلي": 0.735386312007904,
+        "سري": 0.7579171061515808,
+        "سري_جدا": 0.6858442425727844
+      },
+      "knp_votes": {
+        "سري": 2,
+        "داخلي": 2,
+        "سري_جدا": 1
+      },
+      "knp_ratio": 0.4,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "نحن لا نعرب عن اي راي بشان ما اذا كان الضابط ستان دخول (تون) الي فناء (سيمز) سعيا وراء (باتريك) كان مخادعا غير ان ما اذا كانت القاعده الدستوريه وكانت الدعوي التي رفعتها المحكمه ادناه صحيحه، ولم تكن \"مبعدا\" () الكيد، المرجع الوارد اعلاه، في _ (النقطه الاولي، المرجع السالف الذكر، في الساعه ٩: Stanton.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "954a573025a7bdbf361e94a734ed24d84a6a329fade811f9d783fb8faa1208d5",
+      "ingestion_hash": "dfdcbc371b4ea6ad09b681bf8be68c5d686b27cb61c89e985421c9b049a22d33",
+      "post_classification_hash": "dfdcbc371b4ea6ad09b681bf8be68c5d686b27cb61c89e985421c9b049a22d33",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "doc_80.txt",
+    "classification": "سري",
+    "confidence": 0.6303315734863282,
+    "xai": {
+      "decision_path": "CENTROID_FALLBACK",
+      "selected_label": "سري",
+      "centroid_scores": {
+        "عام": 0.7227210402488708,
+        "داخلي": 0.7582646012306213,
+        "سري": 0.7838859558105469,
+        "سري_جدا": 0.7148634791374207
+      },
+      "knp_votes": {
+        "سري": 1,
+        "داخلي": 2,
+        "عام": 1,
+        "سري_جدا": 1
+      },
+      "knp_ratio": 0.4,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "/ (٢٠٠٦) ٧ راي المحكمه ٤٢ (١٩٩٦) (الراي السري) (اختصار هذه القواعد: ولا جدال فيه دستوريا) يوجد تطبيق محدد لهذا المبدا في القواعد تنظيم قبول الادله المقدمه من طرف جنائي ان يظهروا ان شخصا اخر قد ارتكب انظر، علي سبيل المثال، ٤١ C.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "5a83e37832e98e89b283f7266282273ebc758e37064ff38ecf1360aad8364ac4",
+      "ingestion_hash": "63e5a9ec04f9530c11978a0ea0aa14460c3705599d3921dc5cda0a24072f7a42",
+      "post_classification_hash": "63e5a9ec04f9530c11978a0ea0aa14460c3705599d3921dc5cda0a24072f7a42",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "7.docx",
+    "classification": "عام",
+    "confidence": 0.6531918311119079,
+    "xai": {
+      "decision_path": "KNP_DOMINANT",
+      "selected_label": "عام",
+      "centroid_scores": {
+        "عام": 0.6886530518531799,
+        "داخلي": 0.553862452507019,
+        "سري": 0.6742106676101685,
+        "سري_جدا": 0.5887411832809448
+      },
+      "knp_votes": {
+        "سري": 2,
+        "عام": 3
+      },
+      "knp_ratio": 0.6,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "توكيل بنكي خاص وقرر انه وكل عنه: — التوثيق",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "3fb4564c685a25ff6d9bdde1a3cff507d5c0d53127cf9ea3783f642535fdd526",
+      "ingestion_hash": "cc4d8c935a4049d303a24ca10deaf8f870af292ecfa557e6bb554792b1bddaf4",
+      "post_classification_hash": "cc4d8c935a4049d303a24ca10deaf8f870af292ecfa557e6bb554792b1bddaf4",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "11 (2).docx",
+    "classification": "سري",
+    "confidence": 0.5058847284317016,
+    "xai": {
+      "decision_path": "CENTROID_FALLBACK",
+      "selected_label": "سري",
+      "centroid_scores": {
+        "عام": 0.5197778940200806,
+        "داخلي": 0.5509535670280457,
+        "سري": 0.5764745473861694,
+        "سري_جدا": 0.529617190361023
+      },
+      "knp_votes": {
+        "داخلي": 2,
+        "سري": 2,
+        "سري_جدا": 1
+      },
+      "knp_ratio": 0.4,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "توكيل رسمي عام في القضايا وقرر انه وكل عنه: — التوثيق توكيل رسمي عام في القضايا وقرر انه وكل عنه: — التوثيق",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "ba7848e51bf15e7340a50883b84d370755d034cb63b9761db93d29c954eb42b6",
+      "ingestion_hash": "f5ac85cb063bb5806fede9f499fea48c0897327c3ff1485fa5531f862a23fabe",
+      "post_classification_hash": "f5ac85cb063bb5806fede9f499fea48c0897327c3ff1485fa5531f862a23fabe",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "19_تقرير_مالي_داخلي_L3-019-270.docx",
+    "classification": "داخلي",
+    "confidence": 0.6938404226303101,
+    "xai": {
+      "decision_path": "KNP_DOMINANT",
+      "selected_label": "داخلي",
+      "centroid_scores": {
+        "عام": 0.6937195062637329,
+        "داخلي": 0.7564007043838501,
+        "سري": 0.7353550791740417,
+        "سري_جدا": 0.6897404789924622
+      },
+      "knp_votes": {
+        "سري": 1,
+        "داخلي": 3,
+        "عام": 1
+      },
+      "knp_ratio": 0.6,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "تقرير مالي داخلي جمهوريه مصر العربيه شركه الاحسان للتوريدات قسم الحسابات التاريخ: 09/11/2025 الرقم المرجعي: L3-019-270 الموضوع: التقرير المالي للفتره يوليو – سبتمبر 2025 الفتره الماليه: 01/07/2025 – 30/09/2025 الملخص التنفيذي: - بلغت الايرادات الاجماليه عن الربع الثالث 1,814,969.09 جنيه مصري.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "40c8d7e6f1bc558b6f384acad6bd641ed970e50423f83d0c6285c5a455c849a0",
+      "ingestion_hash": "48fe3d7bcda49fdba64f5abe2cb8f6751ee84ad6b77b5e10e6dee4f2478be2bc",
+      "post_classification_hash": "48fe3d7bcda49fdba64f5abe2cb8f6751ee84ad6b77b5e10e6dee4f2478be2bc",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "8 (2).docx",
+    "classification": "عام",
+    "confidence": 0.6310391449928283,
+    "xai": {
+      "decision_path": "KNP_DOMINANT",
+      "selected_label": "عام",
+      "centroid_scores": {
+        "عام": 0.6517319083213806,
+        "داخلي": 0.5450065732002258,
+        "سري": 0.6594942212104797,
+        "سري_جدا": 0.5876411199569702
+      },
+      "knp_votes": {
+        "سري": 2,
+        "عام": 3
+      },
+      "knp_ratio": 0.6,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "توكيل خاص في الامور الزوجيه حضر وقرر انه وكل عنه: — التوثيق",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "5ed3ff6e5cbbb017436c317a3794af235c9cfe522ec17ec577a7866cc1f8966e",
+      "ingestion_hash": "220ef1e5fe7a8e785f38826994606c3a62a57537423663f4d14fef3d2dbab3f9",
+      "post_classification_hash": "220ef1e5fe7a8e785f38826994606c3a62a57537423663f4d14fef3d2dbab3f9",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "doc_175.txt",
+    "classification": "سري",
+    "confidence": 0.6122918581962585,
+    "xai": {
+      "decision_path": "CENTROID_FALLBACK",
+      "selected_label": "سري",
+      "centroid_scores": {
+        "عام": 0.6860321760177612,
+        "داخلي": 0.737883448600769,
+        "سري": 0.7538197636604309,
+        "سري_جدا": 0.6804024577140808
+      },
+      "knp_votes": {
+        "داخلي": 2,
+        "سري": 2,
+        "سري_جدا": 1
+      },
+      "knp_ratio": 0.4,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "غير ان محكمه الاستئناف لم تقصد ان بدلا من ذلك، قامت بتطبيق ما قاعده قاطعه تنص علي ان جميع التماسات اعاده فتح في غير الوقت المناسب بمقتضي الفقره ١٢٢٩ا (ج) (ج) (٧) (الف) اللجنه الفرعيه لتعزيز وحمايه حقوق الانسان انظر ٥٥٨ Fed.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "7012e83b792fed84ad0e4f932fd5bc8f42a6e470ce3a13fca6d1426c8ef518cc",
+      "ingestion_hash": "5c0c4bdff35a4e8ddd7f1923b6f3fe86efecd97b5d286eb46dd3ad4fddaea612",
+      "post_classification_hash": "5c0c4bdff35a4e8ddd7f1923b6f3fe86efecd97b5d286eb46dd3ad4fddaea612",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "doc_50.txt",
+    "classification": "سري",
+    "confidence": 0.6282734251022339,
+    "xai": {
+      "decision_path": "CENTROID_FALLBACK",
+      "selected_label": "سري",
+      "centroid_scores": {
+        "عام": 0.7190242409706116,
+        "داخلي": 0.7571458220481873,
+        "سري": 0.7804557085037231,
+        "سري_جدا": 0.7190331816673279
+      },
+      "knp_votes": {
+        "سري": 2,
+        "عام": 1,
+        "داخلي": 2
+      },
+      "knp_ratio": 0.4,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "...، ج.، وقد تم تشكيلها، وفي معظم الحالات لم تسترد ما يكفي من الرجال اي خدمه لاحقه تقدم الي اصبح من الواضح انه يجب اجراء بعض التغييرات \" بوصفها \"ملامحها الرئيسيه للحبس الانفرادي () المرجع نفسه، الصفحه ١٦٨.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "893481231f6f256b34ebef7b6098cd394afd282b61a093b790c371b151281a20",
+      "ingestion_hash": "5fcec2e3ca190f7819e526721aba779132371739d7f4ac730a2769edbb4fc1fc",
+      "post_classification_hash": "5fcec2e3ca190f7819e526721aba779132371739d7f4ac730a2769edbb4fc1fc",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "20_تقرير_أداء_موظف_L3-020-963.docx",
+    "classification": "داخلي",
+    "confidence": 0.7422393107414246,
+    "xai": {
+      "decision_path": "KNP_DOMINANT",
+      "selected_label": "داخلي",
+      "centroid_scores": {
+        "عام": 0.7728706002235413,
+        "داخلي": 0.8370655179023743,
+        "سري": 0.804671049118042,
+        "سري_جدا": 0.8027870059013367
+      },
+      "knp_votes": {
+        "داخلي": 3,
+        "سري_جدا": 2
+      },
+      "knp_ratio": 0.6,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "مجالات التحسين: - تحسين مهارات العرض والتواصل - زياده المشاركه في التخطيط الاستراتيجي - توثيق افضل للعمليه 4.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "5c9cf7814212a0f24bc04418857fcb8818370515f2152be856ab7bcf62c587c8",
+      "ingestion_hash": "0939aab173e337d3efb1272fad4aa091329211c9c7325d16eb62f0b845d65505",
+      "post_classification_hash": "0939aab173e337d3efb1272fad4aa091329211c9c7325d16eb62f0b845d65505",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "doc_185.txt",
+    "classification": "داخلي",
+    "confidence": 0.6948148870468139,
+    "xai": {
+      "decision_path": "KNP_DOMINANT",
+      "selected_label": "داخلي",
+      "centroid_scores": {
+        "عام": 0.7106354236602783,
+        "داخلي": 0.7580248117446899,
+        "سري": 0.7735487818717957,
+        "سري_جدا": 0.7106266021728516
+      },
+      "knp_votes": {
+        "داخلي": 3,
+        "سري": 2
+      },
+      "knp_ratio": 0.6,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "في هذه الاغراض، لا \" \" يمكن ان يشكل خطرا جسيما من الاصابه البدنيه انظر Bighay, ٥٥٣ U.S., at ______ (Slip op, at ٢-٤)؛ ID، في _ (انظر الصفحه ٦ من المرجع السالف الذكر، في الصفحه ٦) (انظر A--ABBR٠.--، J.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "f210a500e7c0d199c7617788a7fec2111ca8d349d00c1c640ae9d641bb834298",
+      "ingestion_hash": "de897faf2b9df3057cefb675d8b8e59dff634d53fa8ccf64ed6b8eebc7d2953f",
+      "post_classification_hash": "de897faf2b9df3057cefb675d8b8e59dff634d53fa8ccf64ed6b8eebc7d2953f",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "doc_182.txt",
+    "classification": "داخلي",
+    "confidence": 0.6933262252807617,
+    "xai": {
+      "decision_path": "KNP_DOMINANT",
+      "selected_label": "داخلي",
+      "centroid_scores": {
+        "عام": 0.7183237671852112,
+        "داخلي": 0.7555437088012695,
+        "سري": 0.7801424264907837,
+        "سري_جدا": 0.7185606956481934
+      },
+      "knp_votes": {
+        "داخلي": 3,
+        "عام": 1,
+        "سري": 1
+      },
+      "knp_ratio": 0.6,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "(ب) ان تسقط حكومه سند ملكيه الارض عن طريق اتخاذ اجراء، \"جميع احكام ميثاق الامم المتحده المصاغه بعنايه معتبرا ضروريا لحمايه الامـم ويمكن تجنب المصلحه العامه \" ، و \" الاراضي الهنديه \" )١( انظر A/CN.٩/WG.III/WP.٢.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "ae2f3aa410beb0cbf448c1918f83970a63e72b048b5b969f258d688a215e5395",
+      "ingestion_hash": "0539d5d0b88f62fe685cbf643ac2c3262d27c84834a8d721905990e0f27da7a2",
+      "post_classification_hash": "0539d5d0b88f62fe685cbf643ac2c3262d27c84834a8d721905990e0f27da7a2",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "10 (1).docx",
+    "classification": "عام",
+    "confidence": 0.6444796228408813,
+    "xai": {
+      "decision_path": "KNP_DOMINANT",
+      "selected_label": "عام",
+      "centroid_scores": {
+        "عام": 0.6741327047348022,
+        "داخلي": 0.553686797618866,
+        "سري": 0.6569104790687561,
+        "سري_جدا": 0.5988351106643677
+      },
+      "knp_votes": {
+        "سري": 2,
+        "عام": 3
+      },
+      "knp_ratio": 0.6,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "توكيل خاص في امور التجنيد وقرر انه وكل عنه: — التوثيق",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "e1fb8e6dc947202d9ee02f4479aecb334b3ce6241868794c7230fd6cb7988072",
+      "ingestion_hash": "7d06efe3a802c8ef629701ec4ded22c6813292fb652527a4193f53860fcd1b3a",
+      "post_classification_hash": "7d06efe3a802c8ef629701ec4ded22c6813292fb652527a4193f53860fcd1b3a",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "doc_93.txt",
+    "classification": "سري",
+    "confidence": 0.6382386183738709,
+    "xai": {
+      "decision_path": "CENTROID_FALLBACK",
+      "selected_label": "سري",
+      "centroid_scores": {
+        "عام": 0.7448647618293762,
+        "داخلي": 0.7641407251358032,
+        "سري": 0.7970643639564514,
+        "سري_جدا": 0.7313439846038818
+      },
+      "knp_votes": {
+        "سري": 1,
+        "عام": 2,
+        "داخلي": 2
+      },
+      "knp_ratio": 0.4,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "قضيه باكلي ضد فاليو، علي سبيل المثال، فسرت المحكمه رايا من المحكمه الاتحاديه - الحكم المتعلق بالكشف عن الشبهات في الحانات لا يشترط الافشاء الا \"من اجل التي تدعو صراحه الي اجراء الانتخابات او من مرشح محدد بوضوح\" الي \"ضمان ان ]اقتطاعات مـن مـا يتصـل علـي ]اقتران الحكم الاتحادي[ غير غير غير مسموح به \" ٤٢٤ U.S., at ٨٠ )الحاشيه محذوفه(.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "02b518e45e1f0e4b814bcf7eb2ab8b93c0c1ea788c91ba25b41918b5ef362782",
+      "ingestion_hash": "4ecf1cd219f1c5ca81d932561621277358732d156b000794df20f58d1d9b3ff0",
+      "post_classification_hash": "4ecf1cd219f1c5ca81d932561621277358732d156b000794df20f58d1d9b3ff0",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "8 (5).docx",
+    "classification": "عام",
+    "confidence": 0.6310391449928283,
+    "xai": {
+      "decision_path": "KNP_DOMINANT",
+      "selected_label": "عام",
+      "centroid_scores": {
+        "عام": 0.6517319083213806,
+        "داخلي": 0.5450065732002258,
+        "سري": 0.6594942212104797,
+        "سري_جدا": 0.5876411199569702
+      },
+      "knp_votes": {
+        "سري": 2,
+        "عام": 3
+      },
+      "knp_ratio": 0.6,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "توكيل خاص في الامور الزوجيه حضر وقرر انه وكل عنه: — التوثيق",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "6b056e7cae100c41fa1b6434f342ca40908b0a9f5f33c1656b3ffbf0b6a7dc1f",
+      "ingestion_hash": "220ef1e5fe7a8e785f38826994606c3a62a57537423663f4d14fef3d2dbab3f9",
+      "post_classification_hash": "220ef1e5fe7a8e785f38826994606c3a62a57537423663f4d14fef3d2dbab3f9",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "06_خطة_طوارئ_واستجابة_L4-006-814.docx",
+    "classification": "داخلي",
+    "confidence": 0.6548795437812805,
+    "xai": {
+      "decision_path": "CENTROID_FALLBACK",
+      "selected_label": "داخلي",
+      "centroid_scores": {
+        "عام": 0.7709694504737854,
+        "داخلي": 0.8247992396354675,
+        "سري": 0.8144161105155945,
+        "سري_جدا": 0.7817579507827759
+      },
+      "knp_votes": {
+        "داخلي": 2,
+        "سري": 2,
+        "عام": 1
+      },
+      "knp_ratio": 0.4,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "الابلاغ: - اشعار الدفاع المدني فورا - ابلاغ الاداره العليا والموظفين عبر نظام التنبيه 3.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "ef8f8812fb4a9382a523ee457599e81ce0b2c0ac71497f776a532ca5c837a1f7",
+      "ingestion_hash": "c2da18e7eee5a84414dfe256263b69c2ddfd3589d69a81e94936f24ff2debfb3",
+      "post_classification_hash": "c2da18e7eee5a84414dfe256263b69c2ddfd3589d69a81e94936f24ff2debfb3",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "10 (5).docx",
+    "classification": "عام",
+    "confidence": 0.6444796228408813,
+    "xai": {
+      "decision_path": "KNP_DOMINANT",
+      "selected_label": "عام",
+      "centroid_scores": {
+        "عام": 0.6741327047348022,
+        "داخلي": 0.553686797618866,
+        "سري": 0.6569104790687561,
+        "سري_جدا": 0.5988351106643677
+      },
+      "knp_votes": {
+        "سري": 2,
+        "عام": 3
+      },
+      "knp_ratio": 0.6,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "توكيل خاص في امور التجنيد وقرر انه وكل عنه: — التوثيق",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "ead609bb53735f4f1bd9a69f449afe50988dbf0695c0c57021716df631bd4f60",
+      "ingestion_hash": "7d06efe3a802c8ef629701ec4ded22c6813292fb652527a4193f53860fcd1b3a",
+      "post_classification_hash": "7d06efe3a802c8ef629701ec4ded22c6813292fb652527a4193f53860fcd1b3a",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "doc_194.txt",
+    "classification": "داخلي",
+    "confidence": 0.7006352806091308,
+    "xai": {
+      "decision_path": "KNP_DOMINANT",
+      "selected_label": "داخلي",
+      "centroid_scores": {
+        "عام": 0.7280992269515991,
+        "داخلي": 0.7677254676818848,
+        "سري": 0.7932517528533936,
+        "سري_جدا": 0.7231108546257019
+      },
+      "knp_votes": {
+        "داخلي": 3,
+        "سري": 1,
+        "سري_جدا": 1
+      },
+      "knp_ratio": 0.6,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "/ (٢٠١٦) ٧ ...، ج.، ٩٧٢ (CA١١ ٢٠٠٩) (يتمسك بان المطالبه التي قدمها المدعي لم يكن ناضجا لانه لم يستنفد سبل الانتصاف المتاحه من الدوله الطرف وخلصت الي ان المحكمه المحليه \"لم (ا) خطا في استنتاج انها تفتقر الي الاختصاص الموضوعي“)؛ ضد East Providence, ٨٠٧ F.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "a95821cf0bfef1481ccd10e746704c5a4b929f33180e8a4903eecdf2e3556fd1",
+      "ingestion_hash": "ba7f478da8a00afe0653eda8e26ff2c4c2fcbba2537e7942c623c671cea66292",
+      "post_classification_hash": "ba7f478da8a00afe0653eda8e26ff2c4c2fcbba2537e7942c623c671cea66292",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "17_سجل_البيانات_المالية_الحساسة_L4-017-371.docx",
+    "classification": "داخلي",
+    "confidence": 0.7138590359687804,
+    "xai": {
+      "decision_path": "KNP_DOMINANT",
+      "selected_label": "داخلي",
+      "centroid_scores": {
+        "عام": 0.7148113250732422,
+        "داخلي": 0.7897650599479675,
+        "سري": 0.7710199952125549,
+        "سري_جدا": 0.7268388271331787
+      },
+      "knp_votes": {
+        "داخلي": 3,
+        "سري": 1,
+        "عام": 1
+      },
+      "knp_ratio": 0.6,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "صرف مرتبات ومكافات لاختبارات المشاريع – اجمالي: 760,000.00 جنيه ضوابط داخليه وملاحظات: - جميع التحويلات الدوليه تمت بعد اعتماد مزدوج - تفعيل اليه تحقق اضافيه للتحويلات الكبيره - الاحتفاظ بوثائق داعمه لكل معامله لمده 7 سنوات قائمه مدققي الحسابات المعتمدين لفتره المراجعه: - شركه البصيره للمراجعه والاستشارات - ساره حسني توصيات عاجله: 1.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "b688e1a87910c409135aeeca611a1ac090752a95f756ae5db1702ecc98f2237d",
+      "ingestion_hash": "356e79b6ab3516ddc27f3efa7dfb76adcb6d4b1df30b32d4d40348c0b1752c3b",
+      "post_classification_hash": "356e79b6ab3516ddc27f3efa7dfb76adcb6d4b1df30b32d4d40348c0b1752c3b",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "doc_113.txt",
+    "classification": "سري",
+    "confidence": 0.6300476527214051,
+    "xai": {
+      "decision_path": "CENTROID_FALLBACK",
+      "selected_label": "سري",
+      "centroid_scores": {
+        "عام": 0.7241137623786926,
+        "داخلي": 0.7506237030029297,
+        "سري": 0.783412754535675,
+        "سري_جدا": 0.7160395383834839
+      },
+      "knp_votes": {
+        "داخلي": 2,
+        "سري_جدا": 1,
+        "سري": 2
+      },
+      "knp_ratio": 0.4,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "ان يسمحوا لـ(ريتل) و(سادلر) باستعاده الملابس بدلا من ذلك، \"المخاطره\" :: التقليل الي ادني حد من الضرر الذي يلحق بكل من الشرطه وشاغليها اذا كان الضباط يمارسون علي نحو روتيني، دون شك، قياده \" الصيف، ٤٥٢ U.S.، الساعه ٧٠٢-٧٠٣.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "532ed7fbc9a7003ebd624a6f02342c849dac1ddb3dee8ac52fbf7af8de2bc59f",
+      "ingestion_hash": "3e7281ee8799f18080a527e54fd50a660ddbeff7a75ddb5fef75344fa0836918",
+      "post_classification_hash": "3e7281ee8799f18080a527e54fd50a660ddbeff7a75ddb5fef75344fa0836918",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "13_سجل_العملاء_L3-013-815.docx",
+    "classification": "سري",
+    "confidence": 0.6252511477470398,
+    "xai": {
+      "decision_path": "CENTROID_FALLBACK",
+      "selected_label": "سري",
+      "centroid_scores": {
+        "عام": 0.7306323647499084,
+        "داخلي": 0.7592477202415466,
+        "سري": 0.7754185795783997,
+        "سري_جدا": 0.6983999609947205
+      },
+      "knp_votes": {
+        "داخلي": 2,
+        "سري": 2,
+        "سري_جدا": 1
+      },
+      "knp_ratio": 0.4,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "الطلبات الخاصه: تعديل بيانات الاتصال 4.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "7b5e348d51306d826d81cd78c9cdf6133244093106948127977d0313261bbe0f",
+      "ingestion_hash": "02621e834d850587ed03703b313ea940cc6f15d628cc95a4748275396c792fc2",
+      "post_classification_hash": "02621e834d850587ed03703b313ea940cc6f15d628cc95a4748275396c792fc2",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "07_تقرير_تحقيق_داخلي_L4-007-798.docx",
+    "classification": "داخلي",
+    "confidence": 0.7480430030822753,
+    "xai": {
+      "decision_path": "KNP_DOMINANT",
+      "selected_label": "داخلي",
+      "centroid_scores": {
+        "عام": 0.8083693981170654,
+        "داخلي": 0.846738338470459,
+        "سري": 0.8449962139129639,
+        "سري_جدا": 0.8046309947967529
+      },
+      "knp_votes": {
+        "سري": 2,
+        "داخلي": 3
+      },
+      "knp_ratio": 0.6,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "تقرير تحقيق داخلي جمهوريه مصر العربيه شركه النيل للاستثمارات المحدوده اداره التدقيق الداخلي التاريخ: 09/11/2025 الرقم المرجعي: L4-007-798 الموضوع: تقرير تحقيق داخلي القضيه: تلاعب في سجلات ماليه الاطراف المعنيه: - محمد جمال - علي الماجد ملخص التحقيق: 1.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "2a21e26b68987775338652ed3e88402a6c192e56bc9e2e386ad90010cdb73bbc",
+      "ingestion_hash": "78d08cb91664b50c51e333b7383beb8cf2e21ce32c0843415975060af9e4638a",
+      "post_classification_hash": "78d08cb91664b50c51e333b7383beb8cf2e21ce32c0843415975060af9e4638a",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "services_filled_1 (1).docx",
+    "classification": "داخلي",
+    "confidence": 0.727614369392395,
+    "xai": {
+      "decision_path": "KNP_DOMINANT",
+      "selected_label": "داخلي",
+      "centroid_scores": {
+        "عام": 0.7603244781494141,
+        "داخلي": 0.8126906156539917,
+        "سري": 0.8076763153076172,
+        "سري_جدا": 0.7691043615341187
+      },
+      "knp_votes": {
+        "داخلي": 3,
+        "عام": 1,
+        "سري_جدا": 1
+      },
+      "knp_ratio": 0.6,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "ثالثا: اذا لم يبد ممثل الجهه ايه ملاحظات علي البرنامج خلال [ادخل المده] يوما من تاريخ تسلمه للبرنامج، او اي مده يتم الاتفاق عليها حسب طبيعه المشروع، والتعليق عليه واخطار المتعاقد عن مدي مطابقه/ عدم مطابقه البرنامج لمتطلبات العقد، فللمتعاقد الحق في تنفيذ الخدمات بموجب البرنامج، مع مراعاه التزاماته الاخري وفقا للعقد، كما يحق للجهه الحكوميه الاعتماد علي البرنامج الزمني عند التخطيط لاداء انشطتها.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "a4649b80c0bcb12687865eec5955b9209bd7c15352b3002388d525f686a26112",
+      "ingestion_hash": "b4027a89b37c78cb66d930a0a47286d9f374038da8c6c625a1afcb6bd082b65e",
+      "post_classification_hash": "b4027a89b37c78cb66d930a0a47286d9f374038da8c6c625a1afcb6bd082b65e",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "4.docx",
+    "classification": "عام",
+    "confidence": 0.6015009427070617,
+    "xai": {
+      "decision_path": "KNP_DOMINANT",
+      "selected_label": "عام",
+      "centroid_scores": {
+        "عام": 0.6025015711784363,
+        "داخلي": 0.5140175223350525,
+        "سري": 0.6004760265350342,
+        "سري_جدا": 0.5341825485229492
+      },
+      "knp_votes": {
+        "سري": 1,
+        "عام": 3,
+        "سري_جدا": 1
+      },
+      "knp_ratio": 0.6,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "اقرار واقر بما يلي: — التوثيق",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "b8c3c21d42e72b9f3cc8068de76c9a8977bb5ba79d2f15848cc0ceef56f0eb24",
+      "ingestion_hash": "93c71871e73d748e709c2f76e3fe5087399d564a053d634b9b05316703b62caa",
+      "post_classification_hash": "93c71871e73d748e709c2f76e3fe5087399d564a053d634b9b05316703b62caa",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "03_سجل_بيانات_صحية_حساسة_L4-003-346.docx",
+    "classification": "سري",
+    "confidence": 0.5973924732208252,
+    "xai": {
+      "decision_path": "CENTROID_FALLBACK",
+      "selected_label": "سري",
+      "centroid_scores": {
+        "عام": 0.7026582360267639,
+        "داخلي": 0.7197071313858032,
+        "سري": 0.728987455368042,
+        "سري_جدا": 0.6852442026138306
+      },
+      "knp_votes": {
+        "داخلي": 2,
+        "سري": 2,
+        "عام": 1
+      },
+      "knp_ratio": 0.4,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "متابعه دوريه: شهريا السجل الوراثي: - وجود حالات وراثيه متباينه الملاحظات: - مرتفع نسبه التعاملات خلال الربع توقيع الطبيب المعالج: محمود الماجد توقيع مدير اداره البيانات الصحيه: احمد سمير",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "0d34b196597ff4542615500d0fa1cdd0b739f1b63260ee08f501e7b82988cb55",
+      "ingestion_hash": "7a3cdeaecdf86637d6234284fd9df0c4be7b55d6e9cefa79c8340c8f2c889ab1",
+      "post_classification_hash": "7a3cdeaecdf86637d6234284fd9df0c4be7b55d6e9cefa79c8340c8f2c889ab1",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "22_سجل_البيانات_المالية_الحساسة_L4-022-488.docx",
+    "classification": "داخلي",
+    "confidence": 0.7104692959785461,
+    "xai": {
+      "decision_path": "KNP_DOMINANT",
+      "selected_label": "داخلي",
+      "centroid_scores": {
+        "عام": 0.7074920535087585,
+        "داخلي": 0.7841154932975769,
+        "سري": 0.7662175893783569,
+        "سري_جدا": 0.7208232283592224
+      },
+      "knp_votes": {
+        "سري": 1,
+        "داخلي": 3,
+        "عام": 1
+      },
+      "knp_ratio": 0.6,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "صرف مرتبات ومكافات لاختبارات المشاريع – اجمالي: 760,000.00 جنيه ضوابط داخليه وملاحظات: - جميع التحويلات الدوليه تمت بعد اعتماد مزدوج - تفعيل اليه تحقق اضافيه للتحويلات الكبيره - الاحتفاظ بوثائق داعمه لكل معامله لمده 7 سنوات قائمه مدققي الحسابات المعتمدين لفتره المراجعه: - شركه البصيره للمراجعه والاستشارات - علي فهمي توصيات عاجله: 1.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "c00a346bc25e0f16eab883b8e3fce26c48de42c65877836cfbb237ea87fcb121",
+      "ingestion_hash": "d5727743d2c730326ba2d027b2f1d18ba1dab6d90ed647bd145d156bd08ce833",
+      "post_classification_hash": "d5727743d2c730326ba2d027b2f1d18ba1dab6d90ed647bd145d156bd08ce833",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "11 (5).docx",
+    "classification": "سري",
+    "confidence": 0.5058847284317016,
+    "xai": {
+      "decision_path": "CENTROID_FALLBACK",
+      "selected_label": "سري",
+      "centroid_scores": {
+        "عام": 0.5197778940200806,
+        "داخلي": 0.5509535670280457,
+        "سري": 0.5764745473861694,
+        "سري_جدا": 0.529617190361023
+      },
+      "knp_votes": {
+        "داخلي": 2,
+        "سري": 2,
+        "سري_جدا": 1
+      },
+      "knp_ratio": 0.4,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "توكيل رسمي عام في القضايا وقرر انه وكل عنه: — التوثيق توكيل رسمي عام في القضايا وقرر انه وكل عنه: — التوثيق",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "0790b29009cd26d94c6c5c945c95246fded8beea2a5daef2f9731fedeeca0a0f",
+      "ingestion_hash": "f5ac85cb063bb5806fede9f499fea48c0897327c3ff1485fa5531f862a23fabe",
+      "post_classification_hash": "f5ac85cb063bb5806fede9f499fea48c0897327c3ff1485fa5531f862a23fabe",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "doc_11.txt",
+    "classification": "سري",
+    "confidence": 0.6489615893363953,
+    "xai": {
+      "decision_path": "CENTROID_FALLBACK",
+      "selected_label": "سري",
+      "centroid_scores": {
+        "عام": 0.7578160762786865,
+        "داخلي": 0.7674046754837036,
+        "سري": 0.8149359822273254,
+        "سري_جدا": 0.747582733631134
+      },
+      "knp_votes": {
+        "سري": 2,
+        "داخلي": 2,
+        "سري_جدا": 1
+      },
+      "knp_ratio": 0.4,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "اكدت الدائره الرابعه رفض رسوم المحامي علي اساس ان حكم محكمه المقاطعه لا تجعل ليفيمين \"طرفا دائنا\" بموجب الماده ١٨٨-٦٧٢ المكان كما يلي: ٥٦٨ U.S.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "e25757a3a7ea200d94b632f05bb86becf02946493ae39e41ff1276355a867536",
+      "ingestion_hash": "5a4cdc17bfe23d95f22490beb76860b03f17c694ab7dd9c5e7df8c0be77f82ef",
+      "post_classification_hash": "5a4cdc17bfe23d95f22490beb76860b03f17c694ab7dd9c5e7df8c0be77f82ef",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "doc_108.txt",
+    "classification": "سري",
+    "confidence": 0.6363641476631164,
+    "xai": {
+      "decision_path": "CENTROID_FALLBACK",
+      "selected_label": "سري",
+      "centroid_scores": {
+        "عام": 0.7384055852890015,
+        "داخلي": 0.7585615515708923,
+        "سري": 0.7939402461051941,
+        "سري_جدا": 0.7262868285179138
+      },
+      "knp_votes": {
+        "داخلي": 2,
+        "سري": 2,
+        "سري_جدا": 1
+      },
+      "knp_ratio": 0.4,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "_ (٢٠٠٨) ١١ راي المحكمه في قضيه ستوكس ضد نونان، ان القانون الذي يجيز كانت الانتخابات الخاصه باطله في ظل مجلس الدوله الموضوع المطروح علينا هو ما اذا كانت الفقره ٥ من اجل الحصول علي موافقه مسبقه قبل اعاده (ز) ممارسه التعيين في منصب الحاكم في اعقاب قرار محكمه اعلي درجه في المحكمه التي اقرت فيه قرار قانون الانتخابات ولا جدال في ان \"التغيير\" من الانتخاب الي النقطه هي تغيير \"فيما يتعلق بالتصويت\" وبالتالي انظر Allen, ٣٩٣ U.S., at ٥٦٩–٥٧٠; Bresley v.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "fd7433c1413cff449060f2f550046fdbddba9deaf78ed506dc25a6e64cf1e425",
+      "ingestion_hash": "e02cd347b0aee4510355708a6286f3b07ad4e79b288f4a08eafb3b13238e9c74",
+      "post_classification_hash": "e02cd347b0aee4510355708a6286f3b07ad4e79b288f4a08eafb3b13238e9c74",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "04_سجل_العملاء_L3-004-923.docx",
+    "classification": "داخلي",
+    "confidence": 0.6863078498840331,
+    "xai": {
+      "decision_path": "KNP_DOMINANT",
+      "selected_label": "داخلي",
+      "centroid_scores": {
+        "عام": 0.6901753544807434,
+        "داخلي": 0.7438464164733887,
+        "سري": 0.7471205592155457,
+        "سري_جدا": 0.6639891266822815
+      },
+      "knp_votes": {
+        "سري": 2,
+        "داخلي": 3
+      },
+      "knp_ratio": 0.6,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "شكاوي سابقه: شكاوي متعدده تم التعامل معها ملاحظات اضافيه: - يفضل التواصل عبر البريد الالكتروني مسؤول تسجيل البيانات: ليلي النجار",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "67e49035d55818663fd1cd84eb0a29ba75610156e4f37041b91ebd9424d3a276",
+      "ingestion_hash": "268b8a60700865502d33db838769755d8afee3a0d32d73972bba3e948d390eab",
+      "post_classification_hash": "268b8a60700865502d33db838769755d8afee3a0d32d73972bba3e948d390eab",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "12_خطة_طوارئ_واستجابة_L4-012-168.docx",
+    "classification": "داخلي",
+    "confidence": 0.6547029829025268,
+    "xai": {
+      "decision_path": "CENTROID_FALLBACK",
+      "selected_label": "داخلي",
+      "centroid_scores": {
+        "عام": 0.7690383195877075,
+        "داخلي": 0.8245049715042114,
+        "سري": 0.8133147954940796,
+        "سري_جدا": 0.7801693081855774
+      },
+      "knp_votes": {
+        "داخلي": 2,
+        "سري": 2,
+        "عام": 1
+      },
+      "knp_ratio": 0.4,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "الابلاغ: - اشعار الدفاع المدني فورا - ابلاغ الاداره العليا والموظفين عبر نظام التنبيه 3.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "eac3359519f92d1491d4e5007f7b1f343d2bf031c6454c23a84209cfe78b8ce4",
+      "ingestion_hash": "d18692d5dd044869731612b0916169a07e6c928e468698d66498e31242b8597f",
+      "post_classification_hash": "d18692d5dd044869731612b0916169a07e6c928e468698d66498e31242b8597f",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "21_سجل_معالجة_البيانات_العادية_L3-021-242.docx",
+    "classification": "سري",
+    "confidence": 0.6280715441703797,
+    "xai": {
+      "decision_path": "CENTROID_FALLBACK",
+      "selected_label": "سري",
+      "centroid_scores": {
+        "عام": 0.7509763240814209,
+        "داخلي": 0.7788167595863342,
+        "سري": 0.7801192402839661,
+        "سري_جدا": 0.7303714156150818
+      },
+      "knp_votes": {
+        "سري": 1,
+        "داخلي": 2,
+        "سري_جدا": 1,
+        "عام": 1
+      },
+      "knp_ratio": 0.4,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "سجل معالجه البيانات العاديه جمهوريه مصر العربيه الشركه العربيه للخدمات اللوجستيه قسم تقنيه المعلومات التاريخ: 09/11/2025 الرقم المرجعي: L3-021-242 الموضوع: سجل معالجه البيانات تفاصيل البيانات: - نوع البيانات: سجلات الحضور والانصراف وطلبات الاجازه - الغرض من المعالجه: معالجه الحسابات المشتركه وتحليل البيانات الماليه - المسؤول عن المعالجه: ساره سمير - مده الاحتفاظ: 12 شهر - عدد السجلات الحاليه: 325 سجل انشطه المعالجه: 1.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "be37014249e5fe745797de64195bc492abd62c6211863d7ef5312fa003c980ca",
+      "ingestion_hash": "fe2d7801b2c90dd505f4b5780e77f03f132c76456543d6f45c960ec30e60bacb",
+      "post_classification_hash": "fe2d7801b2c90dd505f4b5780e77f03f132c76456543d6f45c960ec30e60bacb",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "doc_164.txt",
+    "classification": "سري",
+    "confidence": 0.643465850353241,
+    "xai": {
+      "decision_path": "CENTROID_FALLBACK",
+      "selected_label": "سري",
+      "centroid_scores": {
+        "عام": 0.7531471252441406,
+        "داخلي": 0.7790470123291016,
+        "سري": 0.8057764172554016,
+        "سري_جدا": 0.7429364323616028
+      },
+      "knp_votes": {
+        "داخلي": 2,
+        "سري": 2,
+        "سري_جدا": 1
+      },
+      "knp_ratio": 0.4,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "تقرير اللجنه الفرعيه لتعزيز وحمايه حقوق الانسان، بما في ذلك، علي سبيل المثال، ما يلي: المرجع اعلاه، الصفحات ١٥٦-١٥٨ (راي يايتس، ج.) (يفسر ذلك (ا) كان يبلغ عن برادي بصوره غير صحيحه ويرفض الافادات الكتابيه الخطيه)؛ انظر ايضا Talmadge v.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "c0b3df4218b1bb2a740587d3c7e1af675cbb08a4ef27200cec34372af5c173be",
+      "ingestion_hash": "67b3b91772dcf8517a02437968958158c465f14ae42942692b6703d0efb00e9a",
+      "post_classification_hash": "67b3b91772dcf8517a02437968958158c465f14ae42942692b6703d0efb00e9a",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "doc_130.txt",
+    "classification": "سري",
+    "confidence": 0.6389726853370666,
+    "xai": {
+      "decision_path": "CENTROID_FALLBACK",
+      "selected_label": "سري",
+      "centroid_scores": {
+        "عام": 0.743059515953064,
+        "داخلي": 0.7648870348930359,
+        "سري": 0.7982878088951111,
+        "سري_جدا": 0.7297982573509216
+      },
+      "knp_votes": {
+        "داخلي": 2,
+        "سري_جدا": 1,
+        "عام": 1,
+        "سري": 1
+      },
+      "knp_ratio": 0.4,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "وينبغي لتلك المحكمه ان تتناول، في المقام الاول، ما اذا كان - اعاده النظر في حكمها بشان الحصانه السياديه في ضوء ما يلي: تطور وقائعي جديد، واذا كان ذلك ضروريا - مسائل اخري في القضيه متسقه مع انظر قضيه كييمبا ضد اوباما، ٥٥٩ الولايات المتحده الامريكيه (٢٠١٠) (لكل محكمه).",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "3b59706f713cc2283277dcad9e39633a6f4cd78ef8d4d631c98182db9535cee8",
+      "ingestion_hash": "aa98b0e6bc8bd236877e06a4c5fbdb4f11fa67ae8dcb4c6748008e05a941fbfe",
+      "post_classification_hash": "aa98b0e6bc8bd236877e06a4c5fbdb4f11fa67ae8dcb4c6748008e05a941fbfe",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "02_تقرير_تحقيق_داخلي_L4-002-794.docx",
+    "classification": "داخلي",
+    "confidence": 0.750151970386505,
+    "xai": {
+      "decision_path": "KNP_DOMINANT",
+      "selected_label": "داخلي",
+      "centroid_scores": {
+        "عام": 0.8058872818946838,
+        "داخلي": 0.8502532839775085,
+        "سري": 0.8461645841598511,
+        "سري_جدا": 0.8059728145599365
+      },
+      "knp_votes": {
+        "داخلي": 3,
+        "سري": 1,
+        "سري_جدا": 1
+      },
+      "knp_ratio": 0.6,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "تقرير تحقيق داخلي جمهوريه مصر العربيه مؤسسه البحر المتوسط للخدمات الماليه اداره التدقيق الداخلي التاريخ: 09/11/2025 الرقم المرجعي: L4-002-794 الموضوع: تقرير تحقيق داخلي القضيه: اختلاس موارد الشركه الاطراف المعنيه: - هشام سمير - علي فهمي ملخص التحقيق: 1.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "1ee6dd3f15a773cbb60a834b2f303afd09dca10558c030af8a47f7951be5bd17",
+      "ingestion_hash": "248cc533792b87627eec32c55bd7435a373ea42305d33189e299019826a95585",
+      "post_classification_hash": "248cc533792b87627eec32c55bd7435a373ea42305d33189e299019826a95585",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "doc_44.txt",
+    "classification": "داخلي",
+    "confidence": 0.6808322811126708,
+    "xai": {
+      "decision_path": "KNP_DOMINANT",
+      "selected_label": "داخلي",
+      "centroid_scores": {
+        "عام": 0.6814782023429871,
+        "داخلي": 0.7347204685211182,
+        "سري": 0.7494425177574158,
+        "سري_جدا": 0.6751248240470886
+      },
+      "knp_votes": {
+        "داخلي": 3,
+        "سري": 2
+      },
+      "knp_ratio": 0.6,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "الفقره ٢١٥-٤ (الغرب ٢٠٠٣) (”الاجراءات الراميه الي انفاذ“ النظام الاساسي) (ا) \"يمنح كليا او جزئيا لاي شخص يحاكم\")؛ الماده ٧٤٠-٤ (ا) (غرب ٢٠٠٢) (اجراءات الانتقام للمبلغين عن المخالفات)؛ N.C.Gen.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "4910a50b9c17528f63682eb7087b414c25100db1f006455f87b9d029b637502a",
+      "ingestion_hash": "502975d9627aea36483550c1e6116da27f355ddb82efb966a93854e0f2370f2f",
+      "post_classification_hash": "502975d9627aea36483550c1e6116da27f355ddb82efb966a93854e0f2370f2f",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "05_خطة_طوارئ_واستجابة_L4-005-199.docx",
+    "classification": "داخلي",
+    "confidence": 0.6544194555282593,
+    "xai": {
+      "decision_path": "CENTROID_FALLBACK",
+      "selected_label": "داخلي",
+      "centroid_scores": {
+        "عام": 0.7680743932723999,
+        "داخلي": 0.8240324258804321,
+        "سري": 0.8135010004043579,
+        "سري_جدا": 0.7782269716262817
+      },
+      "knp_votes": {
+        "داخلي": 2,
+        "سري": 2,
+        "عام": 1
+      },
+      "knp_ratio": 0.4,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "الابلاغ: - اشعار الدفاع المدني فورا - ابلاغ الاداره العليا والموظفين عبر نظام التنبيه 3.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "7b84855b08316876ff6144fbda56434ded8fb51a6ede993210ab20e81f5f42bf",
+      "ingestion_hash": "61c355be226331be23fb433e30193fbdaa758612d3d9fb85229f1949cf59a4bd",
+      "post_classification_hash": "61c355be226331be23fb433e30193fbdaa758612d3d9fb85229f1949cf59a4bd",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "16_تقرير_تحقيق_داخلي_L4-016-985.docx",
+    "classification": "داخلي",
+    "confidence": 0.7494550967216491,
+    "xai": {
+      "decision_path": "KNP_DOMINANT",
+      "selected_label": "داخلي",
+      "centroid_scores": {
+        "عام": 0.8122194409370422,
+        "داخلي": 0.8490918278694153,
+        "سري": 0.845331609249115,
+        "سري_جدا": 0.8067901730537415
+      },
+      "knp_votes": {
+        "داخلي": 3,
+        "سري": 1,
+        "عام": 1
+      },
+      "knp_ratio": 0.6,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "تقرير تحقيق داخلي جمهوريه مصر العربيه مؤسسه البحر المتوسط للخدمات الماليه اداره التدقيق الداخلي التاريخ: 09/11/2025 الرقم المرجعي: L4-016-985 الموضوع: تقرير تحقيق داخلي القضيه: اختلاس موارد الشركه الاطراف المعنيه: - احمد الماجد - محمود حسني ملخص التحقيق: 1.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "1ca4620357d0d606219bdd1b7c2cedf76f308bb4749a79310048100d3fcdf288",
+      "ingestion_hash": "8c0f258531d1fab367a9c218c73990bd45c560a8ae5f86a4bf769957f0155faa",
+      "post_classification_hash": "8c0f258531d1fab367a9c218c73990bd45c560a8ae5f86a4bf769957f0155faa",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "doc_112.txt",
+    "classification": "داخلي",
+    "confidence": 0.6349362874031066,
+    "xai": {
+      "decision_path": "KNP_DOMINANT",
+      "selected_label": "داخلي",
+      "centroid_scores": {
+        "عام": 0.5925247073173523,
+        "داخلي": 0.6582271456718445,
+        "سري": 0.6696324348449707,
+        "سري_جدا": 0.5982946157455444
+      },
+      "knp_votes": {
+        "داخلي": 3,
+        "سري_جدا": 1,
+        "عام": 1
+      },
+      "knp_ratio": 0.6,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "١, ــــ (٢٠١٢) مطالبه دون اي دليل يدعمها وفي مثل هذه الظروف، حيث يهمل محامو الاحضار في الولايه احضار محامو الاحضار \"اي دليل مقبول\" لدعم تقديم عدم فعاليه المساعده المقدمه من محامي المحكمه الابتدائيه، ويبدو ان ان تكون حجه قويه ان الدوله المساعده غير الفعاله التي يقدمها سيسل تؤدي الي تقصير اجرائي المساعده غير الفعاله المقدمه من الدوله قد يوفر المحامي سببا لعذر تقصير مما يسمح لمحكمه الاحضار الاتحاديه موازاه الخطوط العريضه الكامله للمساعده غير الفعاله التي يقدمها جالو ولهذا السبب، لا ينبغي للدائره الخامسه ان تقوم بما يلي: وخلصت الي انها لم تتمكن من النظر في الشهاده والشهاده الداعمه لمطالبه شركه Gallow بسبب شركه Cul- لان ضد بينهولستر، ٥٦٣ U.S.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "edcdbee2af914595575848528511c3245069fc2b2919899fea9bcc0819108e67",
+      "ingestion_hash": "e872607c9506a455ff29d539dfd4620e41a10db9f527ccac468feccfd27af132",
+      "post_classification_hash": "e872607c9506a455ff29d539dfd4620e41a10db9f527ccac468feccfd27af132",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "3.docx",
+    "classification": "عام",
+    "confidence": 0.6015009427070617,
+    "xai": {
+      "decision_path": "KNP_DOMINANT",
+      "selected_label": "عام",
+      "centroid_scores": {
+        "عام": 0.6025015711784363,
+        "داخلي": 0.5140175223350525,
+        "سري": 0.6004760265350342,
+        "سري_جدا": 0.5341825485229492
+      },
+      "knp_votes": {
+        "سري": 1,
+        "عام": 3,
+        "سري_جدا": 1
+      },
+      "knp_ratio": 0.6,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "اقرار واقر بما يلي: — التوثيق",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "6cb46f2161ee9754ca954b874610ed4475cffe81af2082ea71d3a9e7c46327a4",
+      "ingestion_hash": "93c71871e73d748e709c2f76e3fe5087399d564a053d634b9b05316703b62caa",
+      "post_classification_hash": "93c71871e73d748e709c2f76e3fe5087399d564a053d634b9b05316703b62caa",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "6 (4).docx",
+    "classification": "عام",
+    "confidence": 0.6531918311119079,
+    "xai": {
+      "decision_path": "KNP_DOMINANT",
+      "selected_label": "عام",
+      "centroid_scores": {
+        "عام": 0.6886530518531799,
+        "داخلي": 0.553862452507019,
+        "سري": 0.6742106676101685,
+        "سري_جدا": 0.5887411832809448
+      },
+      "knp_votes": {
+        "سري": 2,
+        "عام": 3
+      },
+      "knp_ratio": 0.6,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "توكيل بنكي خاص وقرر انه وكل عنه: — التوثيق",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "d27939438d95440486f2488c625435fb427a41d054944ac7003b09c06d76d5ac",
+      "ingestion_hash": "cc4d8c935a4049d303a24ca10deaf8f870af292ecfa557e6bb554792b1bddaf4",
+      "post_classification_hash": "cc4d8c935a4049d303a24ca10deaf8f870af292ecfa557e6bb554792b1bddaf4",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "09_تقرير_تحقيق_داخلي_L4-009-746.docx",
+    "classification": "داخلي",
+    "confidence": 0.7501930260658264,
+    "xai": {
+      "decision_path": "KNP_DOMINANT",
+      "selected_label": "داخلي",
+      "centroid_scores": {
+        "عام": 0.8111942410469055,
+        "داخلي": 0.8503217101097107,
+        "سري": 0.8441891074180603,
+        "سري_جدا": 0.8055620193481445
+      },
+      "knp_votes": {
+        "سري": 1,
+        "داخلي": 3,
+        "عام": 1
+      },
+      "knp_ratio": 0.6,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "تقرير تحقيق داخلي جمهوريه مصر العربيه مؤسسه البحر المتوسط للخدمات الماليه اداره التدقيق الداخلي التاريخ: 09/11/2025 الرقم المرجعي: L4-009-746 الموضوع: تقرير تحقيق داخلي القضيه: تلاعب في سجلات ماليه الاطراف المعنيه: - خالد الشريف - مريم الزهراني ملخص التحقيق: 1.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "8b016df73ec4e4c74c76d09bf9510387b5fd84ba1e3914bc7b392187cfc29d81",
+      "ingestion_hash": "edaf397b02c65e4722cab8d748d36674c5df87a9b9d68fc03a13c1d9f759deee",
+      "post_classification_hash": "edaf397b02c65e4722cab8d748d36674c5df87a9b9d68fc03a13c1d9f759deee",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "10_تقرير_تحقيق_داخلي_L4-010-349.docx",
+    "classification": "داخلي",
+    "confidence": 0.6686556196212768,
+    "xai": {
+      "decision_path": "CENTROID_FALLBACK",
+      "selected_label": "داخلي",
+      "centroid_scores": {
+        "عام": 0.8126460909843445,
+        "داخلي": 0.8477593660354614,
+        "سري": 0.8460984230041504,
+        "سري_جدا": 0.8034810423851013
+      },
+      "knp_votes": {
+        "سري": 2,
+        "داخلي": 2,
+        "عام": 1
+      },
+      "knp_ratio": 0.4,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "تقرير تحقيق داخلي جمهوريه مصر العربيه مجموعه القاهره الصناعيه القابضه اداره التدقيق الداخلي التاريخ: 09/11/2025 الرقم المرجعي: L4-010-349 الموضوع: تقرير تحقيق داخلي القضيه: خرق سياسات الشراء الاطراف المعنيه: - خالد حسني - ساره الماجد ملخص التحقيق: 1.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "c28a0df565e50ccf3a56be374643a9968cd677fa3ec5185e8dcb90374bfa1869",
+      "ingestion_hash": "d44ef0f71893a53491638e335cc295b3b677abd4dfddb9b4ac1ce99dffa1156d",
+      "post_classification_hash": "d44ef0f71893a53491638e335cc295b3b677abd4dfddb9b4ac1ce99dffa1156d",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "10_سجل_معالجة_البيانات_العادية_L3-010-213.docx",
+    "classification": "داخلي",
+    "confidence": 0.6961735153198242,
+    "xai": {
+      "decision_path": "KNP_DOMINANT",
+      "selected_label": "داخلي",
+      "centroid_scores": {
+        "عام": 0.7469850182533264,
+        "داخلي": 0.760289192199707,
+        "سري": 0.7681204080581665,
+        "سري_جدا": 0.7277740240097046
+      },
+      "knp_votes": {
+        "داخلي": 3,
+        "سري": 1,
+        "سري_جدا": 1
+      },
+      "knp_ratio": 0.6,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "سجل معالجه البيانات العاديه جمهوريه مصر العربيه المؤسسه المصريه للتجاره والخدمات المحدوده قسم تقنيه المعلومات التاريخ: 09/11/2025 الرقم المرجعي: L3-010-213 الموضوع: سجل معالجه البيانات تفاصيل البيانات: - نوع البيانات: سجلات الحضور والانصراف وطلبات الاجازه - الغرض من المعالجه: معالجه الحسابات المشتركه وتحليل البيانات الماليه - المسؤول عن المعالجه: خالد الماجد - مده الاحتفاظ: 12 شهر - عدد السجلات الحاليه: 188 سجل انشطه المعالجه: 1.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "598c07934975453dcd211e570c559a9eb60be24d78e761b0fb96547434505721",
+      "ingestion_hash": "6ce160a8b85ec3a322b93367478d5d3a3e839d51ad38a89159437b6951b074ce",
+      "post_classification_hash": "6ce160a8b85ec3a322b93367478d5d3a3e839d51ad38a89159437b6951b074ce",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "003.docx",
+    "classification": "داخلي",
+    "confidence": 0.7277588868141174,
+    "xai": {
+      "decision_path": "KNP_DOMINANT",
+      "selected_label": "داخلي",
+      "centroid_scores": {
+        "عام": 0.7616205215454102,
+        "داخلي": 0.812931478023529,
+        "سري": 0.8087982535362244,
+        "سري_جدا": 0.7697954773902893
+      },
+      "knp_votes": {
+        "داخلي": 3,
+        "عام": 1,
+        "سري_جدا": 1
+      },
+      "knp_ratio": 0.6,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "ثالثا: — اذا لم يبد ممثل الجهه ايه ملاحظات علي البرنامج خلال [ادخل المده] يوما من تاريخ تسلمه للبرنامج، او اي مده يتم الاتفاق عليها حسب طبيعه المشروع، والتعليق عليه واخطار المتعاقد عن مدي مطابقه/ عدم مطابقه البرنامج لمتطلبات العقد، فللمتعاقد الحق في تنفيذ الخدمات بموجب البرنامج، مع مراعاه التزاماته الاخري وفقا للعقد، كما يحق للجهه الحكوميه الاعتماد علي البرنامج الزمني عند التخطيط لاداء انشطتها.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "31c7c1bfb50a56c698296249f1d7266f0d7947b830256058ceb1f3a3ed158a96",
+      "ingestion_hash": "1d4eb030cefff989039916305449588aa9ff86ec8f05032e71119608166a0a36",
+      "post_classification_hash": "1d4eb030cefff989039916305449588aa9ff86ec8f05032e71119608166a0a36",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "doc_172.txt",
+    "classification": "سري",
+    "confidence": 0.6269526696205139,
+    "xai": {
+      "decision_path": "CENTROID_FALLBACK",
+      "selected_label": "سري",
+      "centroid_scores": {
+        "عام": 0.7241791486740112,
+        "داخلي": 0.7585485577583313,
+        "سري": 0.7782544493675232,
+        "سري_جدا": 0.7181867361068726
+      },
+      "knp_votes": {
+        "داخلي": 2,
+        "سري": 2,
+        "سري_جدا": 1
+      },
+      "knp_ratio": 0.4,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "United States, ٥١١ الولايات المتحده الامريكيه ٣٦٨, ٣٧١ (١٩٩٤) (”يشارك في هذه البنود العديده في القائمه المحامون المؤيدون لتفسير البنود الاخري علي انها (ا) ان تكون تلك الدوله قد حصلت علي تلك الصفه كذلك\"؛ ويدعي وارن ان الكانون ينطبق علي الماده ٥٠٢ (١٦) من قانون المياه النقيه، الذي ينص علي ان عباره \" عندما يستخدم بدون مؤهل يشمل رسما وتصريف للملوثات \" .",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "0c5fdcb3507e6e828f13f82c6300bb99ced8ee2ff8850f6c3dd88b96ec0ff34a",
+      "ingestion_hash": "d8bd97a86cca640cdabdb449b9802790f7e73310d3ac2ab460e11395a4e7189d",
+      "post_classification_hash": "d8bd97a86cca640cdabdb449b9802790f7e73310d3ac2ab460e11395a4e7189d",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "24_سجل_بيانات_صحية_حساسة_L4-024-838.docx",
+    "classification": "سري",
+    "confidence": 0.6156284189224244,
+    "xai": {
+      "decision_path": "CENTROID_FALLBACK",
+      "selected_label": "سري",
+      "centroid_scores": {
+        "عام": 0.7453547120094299,
+        "داخلي": 0.7384040355682373,
+        "سري": 0.7593806982040405,
+        "سري_جدا": 0.7050056457519531
+      },
+      "knp_votes": {
+        "داخلي": 1,
+        "سري": 2,
+        "عام": 2
+      },
+      "knp_ratio": 0.4,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "متابعه دوريه: كل 6 اشهر السجل الوراثي: - لا توجد امراض وراثيه مؤكده الملاحظات: - العميل يطلب متابعه شهريه توقيع الطبيب المعالج: علي حسني توقيع مدير اداره البيانات الصحيه: ساره الماجد",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "ecb5e6be8695a9fea1e277b359f3aea425fad5528d5b21fffcd22fd4276368d3",
+      "ingestion_hash": "2d540724214b38db4ee2fb26b575a72d36191917e81e3c285e3d4e55f0d744c9",
+      "post_classification_hash": "2d540724214b38db4ee2fb26b575a72d36191917e81e3c285e3d4e55f0d744c9",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "doc_123.txt",
+    "classification": "سري",
+    "confidence": 0.6100928759574891,
+    "xai": {
+      "decision_path": "CENTROID_FALLBACK",
+      "selected_label": "سري",
+      "centroid_scores": {
+        "عام": 0.6957786679267883,
+        "داخلي": 0.7242419719696045,
+        "سري": 0.7501547932624817,
+        "سري_جدا": 0.6893764734268188
+      },
+      "knp_votes": {
+        "سري": 2,
+        "سري_جدا": 1,
+        "داخلي": 2
+      },
+      "knp_ratio": 0.4,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "٢٢, ٢٠٠٩, ٢٠٠٩()٥( يفترض انه لو كشف عن هذه الملاحظه، كان سيقبل في محاكمه (سميث) علي سبيل الموت )٦( ولكن المذكره كان يمكن ان تكون قيمه ادني حد ادني من قيمه العزل لانه، خلافا لقيمه سميث وهي غامضه في ضوء السياق الذي شهد الضابط نارسيس بان: كان (راسل) واعيا و قادرا علي التحدث، لكنها كانت في () المرجع نفسه، الصفحه ٢٠ (Dec.٤, ١٩٩٥).",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "893b312b24256122c010e6a4b5014b40d93a5220fbef5e67adb08aab920f56f0",
+      "ingestion_hash": "19e14f7677cd3dcbfd1b3c8246c3306a9b07033150c01c5a302745b7638df8cd",
+      "post_classification_hash": "19e14f7677cd3dcbfd1b3c8246c3306a9b07033150c01c5a302745b7638df8cd",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "07_تقرير_مالي_داخلي_L3-007-851.docx",
+    "classification": "داخلي",
+    "confidence": 0.69435311794281,
+    "xai": {
+      "decision_path": "KNP_DOMINANT",
+      "selected_label": "داخلي",
+      "centroid_scores": {
+        "عام": 0.6902378797531128,
+        "داخلي": 0.7572551965713501,
+        "سري": 0.7344635128974915,
+        "سري_جدا": 0.6894252896308899
+      },
+      "knp_votes": {
+        "سري": 1,
+        "داخلي": 3,
+        "سري_جدا": 1
+      },
+      "knp_ratio": 0.6,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "تفصيل الايرادات: - ايرادات المبيعات المحليه: 811395.68 جنيه - ايرادات العقود: 387235.58 جنيه - ايرادات خدمات: 58151.50 جنيه تفصيل المصروفات: - رواتب واجور: 462433.43 جنيه - مصروفات تشغيليه: 199372.36 جنيه - مصروفات تسويقيه: 67470.71 جنيه عمليات مصرفيه بارزه خلال الربع: - تحويل توريد لمورد المواد الخام — 350,000.00 جنيه — مرجع: TR-2025-07-3491 - صرف مرتبات شهر سبتمبر — اجمالي: 852325.20 جنيه تفاصيل الحساب البنكي (لاغراض السندات والتحويلات): - اسم البنك: البنك الاهلي المصري - اسم الحساب: الشركه العربيه للخدمات اللوجستيه – الحساب الجاري - رقم الحساب الداخلي: 3754 7430 7673 3307 - رمز الفرع: 0456 - IBAN (شكلي): EG84 8648 9769 3125 0830 0548 7647 ملاحظات ومخاطر ماليه: - تذبذب في بند الصيانه بسبب تحديثات البنيه التحتيه.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "afdf4f73ccc5eaa33e93af80d000ae8ac5fcaead50ae0413fb4a9e98842a95bd",
+      "ingestion_hash": "e046f05a8f1f9070d4108c9cf42b6b637b5ddcf73c7f0f8db579ee6c78db1364",
+      "post_classification_hash": "e046f05a8f1f9070d4108c9cf42b6b637b5ddcf73c7f0f8db579ee6c78db1364",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "services_filled_1 (2).docx",
+    "classification": "داخلي",
+    "confidence": 0.7276354694366455,
+    "xai": {
+      "decision_path": "KNP_DOMINANT",
+      "selected_label": "داخلي",
+      "centroid_scores": {
+        "عام": 0.7607676982879639,
+        "داخلي": 0.8127257823944092,
+        "سري": 0.8080695271492004,
+        "سري_جدا": 0.7695453763008118
+      },
+      "knp_votes": {
+        "داخلي": 3,
+        "عام": 1,
+        "سري_جدا": 1
+      },
+      "knp_ratio": 0.6,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "ثالثا: اذا لم يبد ممثل الجهه ايه ملاحظات علي البرنامج خلال [ادخل المده] يوما من تاريخ تسلمه للبرنامج، او اي مده يتم الاتفاق عليها حسب طبيعه المشروع، والتعليق عليه واخطار المتعاقد عن مدي مطابقه/ عدم مطابقه البرنامج لمتطلبات العقد، فللمتعاقد الحق في تنفيذ الخدمات بموجب البرنامج، مع مراعاه التزاماته الاخري وفقا للعقد، كما يحق للجهه الحكوميه الاعتماد علي البرنامج الزمني عند التخطيط لاداء انشطتها.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "3295106d50f3e2706cf5de8428a19d52f51b474d99bf6db8cf3b8458e1d58832",
+      "ingestion_hash": "7d519946230fe0ae1bb5e55ba291eed08c112cf1b08e913315840d69ee6de15d",
+      "post_classification_hash": "7d519946230fe0ae1bb5e55ba291eed08c112cf1b08e913315840d69ee6de15d",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "01_تقرير_تحقيق_داخلي_L4-001-875.docx",
+    "classification": "سري",
+    "confidence": 0.6683126902580261,
+    "xai": {
+      "decision_path": "CENTROID_FALLBACK",
+      "selected_label": "سري",
+      "centroid_scores": {
+        "عام": 0.8133384585380554,
+        "داخلي": 0.8466848731040955,
+        "سري": 0.8471878170967102,
+        "سري_جدا": 0.8038699626922607
+      },
+      "knp_votes": {
+        "سري": 2,
+        "داخلي": 2,
+        "عام": 1
+      },
+      "knp_ratio": 0.4,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "تقرير تحقيق داخلي جمهوريه مصر العربيه مجموعه اطلس للطاقه اداره التدقيق الداخلي التاريخ: 09/11/2025 الرقم المرجعي: L4-001-875 الموضوع: تقرير تحقيق داخلي القضيه: خرق سياسات الشراء الاطراف المعنيه: - هشام الشريف - احمد حسني ملخص التحقيق: 1.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "2d1cf75a1c2344b32b10bf4c1ab6e7825ff49486a1897916259abf074d3525ec",
+      "ingestion_hash": "2b8aba3eeef094757ad4be62ddeca03b5ab49233f2904395f7c028929d03d481",
+      "post_classification_hash": "2b8aba3eeef094757ad4be62ddeca03b5ab49233f2904395f7c028929d03d481",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "09_تقرير_مالي_داخلي_L3-009-838.docx",
+    "classification": "داخلي",
+    "confidence": 0.692891743183136,
+    "xai": {
+      "decision_path": "KNP_DOMINANT",
+      "selected_label": "داخلي",
+      "centroid_scores": {
+        "عام": 0.682015597820282,
+        "داخلي": 0.7548195719718933,
+        "سري": 0.7266658544540405,
+        "سري_جدا": 0.6782232522964478
+      },
+      "knp_votes": {
+        "داخلي": 3,
+        "سري": 1,
+        "سري_جدا": 1
+      },
+      "knp_ratio": 0.6,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "تقرير مالي داخلي جمهوريه مصر العربيه الشركه العربيه للخدمات اللوجستيه قسم الحسابات التاريخ: 09/11/2025 الرقم المرجعي: L3-009-838 الموضوع: التقرير المالي للفتره يوليو – سبتمبر 2025 الفتره الماليه: 01/07/2025 – 30/09/2025 الملخص التنفيذي: - بلغت الايرادات الاجماليه عن الربع الثالث 1,425,339.10 جنيه مصري.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "995f216d9f9fb3e5a0ab1b313fccedbc10bbe3876cebf2e4140286d1dec9e9cd",
+      "ingestion_hash": "e150e933975f90eeb39af94f5e851b9219d890b704308d71963fddd6d59a9bde",
+      "post_classification_hash": "e150e933975f90eeb39af94f5e851b9219d890b704308d71963fddd6d59a9bde",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "15_تراخيص_نقل_البيانات_عابرة_الحد_L4-015-750.docx",
+    "classification": "داخلي",
+    "confidence": 0.742037501335144,
+    "xai": {
+      "decision_path": "KNP_DOMINANT",
+      "selected_label": "داخلي",
+      "centroid_scores": {
+        "عام": 0.7992977499961853,
+        "داخلي": 0.8367291688919067,
+        "سري": 0.8384785652160645,
+        "سري_جدا": 0.7651304006576538
+      },
+      "knp_votes": {
+        "داخلي": 3,
+        "سري": 1,
+        "عام": 1
+      },
+      "knp_ratio": 0.6,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "الاجراءات بعد الانتهاء: اعاده البيانات او حذفها بشكل امن بعد الانتهاء الملاحظات: - مرتفع نسبه التعاملات خلال الربع توقيع مسؤول الامتثال: نور سعيد توقيع المدير التنفيذي: ساره النجار",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "371175ac460b3a56d2885a3a5ec66a210b37da648ac26af6fc56109776e00ba7",
+      "ingestion_hash": "42a66b7894b4edcdf3829c0440a87589d46eecc854389aee43e77e8df6d863bb",
+      "post_classification_hash": "42a66b7894b4edcdf3829c0440a87589d46eecc854389aee43e77e8df6d863bb",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "doc_111.txt",
+    "classification": "سري",
+    "confidence": 0.6408811664581299,
+    "xai": {
+      "decision_path": "CENTROID_FALLBACK",
+      "selected_label": "سري",
+      "centroid_scores": {
+        "عام": 0.7387585639953613,
+        "داخلي": 0.7715959548950195,
+        "سري": 0.8014686107635498,
+        "سري_جدا": 0.742886483669281
+      },
+      "knp_votes": {
+        "داخلي": 2,
+        "سري": 1,
+        "سري_جدا": 1,
+        "عام": 1
+      },
+      "knp_ratio": 0.4,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "الدائره السابعه وافقت علي النص رفض مره اخري انتهاك الدائره الخامسه لحرمه الدوله () \"قد يكون كذلك فعلا،\" قالت المحكمه: \"ان: لمجرد كون المدعي عليهم موظفين عموميين واجب ضماني بان ينفذ \" ٥٢٣ F.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "419b7baccd44c5848f8e5372971a741534ddc21aca6456adbde28a154dd80826",
+      "ingestion_hash": "049cd01eaf183ec14995c583d98cb9a3fba8e706c8a5af622ddaa0ff37472e1a",
+      "post_classification_hash": "049cd01eaf183ec14995c583d98cb9a3fba8e706c8a5af622ddaa0ff37472e1a",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "08_سجل_بيانات_صحية_حساسة_L4-008-740.docx",
+    "classification": "سري",
+    "confidence": 0.5893440222740174,
+    "xai": {
+      "decision_path": "CENTROID_FALLBACK",
+      "selected_label": "سري",
+      "centroid_scores": {
+        "عام": 0.6868993043899536,
+        "داخلي": 0.6908919215202332,
+        "سري": 0.7155733704566956,
+        "سري_جدا": 0.6716075539588928
+      },
+      "knp_votes": {
+        "سري": 2,
+        "داخلي": 1,
+        "عام": 1,
+        "سري_جدا": 1
+      },
+      "knp_ratio": 0.4,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "سجل بيانات صحيه حساسه جمهوريه مصر العربيه شركه النيل للاستثمارات المحدوده اداره البيانات الصحيه التاريخ: 09/11/2025 الرقم المرجعي: L4-008-740 الموضوع: سجل بيانات صحيه حساسه البيانات الشخصيه: - الاسم: ساره الشريف - رقم الهويه: 2180896046201 - تاريخ الميلاد: 14/12/1975 - الجنس: ذكر التشخيص الطبي: - ارتفاع ضغط الدم المزمن - مضاعفات بسيطه تحتاج متابعه - تاريخ العمليات: عمليه جراحيه طفيفه 2018 العلاج الموصوف: 1.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "98a19620a5bbbab3e512c7aa6e802f22a48691dbbbdb22a573f5b2c1bef9e4d1",
+      "ingestion_hash": "565478e240c647d829c3c75e70d356dcce6d6db115810b3ed9f472364bf7a30c",
+      "post_classification_hash": "565478e240c647d829c3c75e70d356dcce6d6db115810b3ed9f472364bf7a30c",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "doc_150.txt",
+    "classification": "سري",
+    "confidence": 0.6342594718933106,
+    "xai": {
+      "decision_path": "CENTROID_FALLBACK",
+      "selected_label": "سري",
+      "centroid_scores": {
+        "عام": 0.7294428944587708,
+        "داخلي": 0.7675179839134216,
+        "سري": 0.7904324531555176,
+        "سري_جدا": 0.7285382747650146
+      },
+      "knp_votes": {
+        "سري": 1,
+        "داخلي": 2,
+        "سري_جدا": 1,
+        "عام": 1
+      },
+      "knp_ratio": 0.4,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "١, ٢٦–٢٧ (١٩٩١) (--ABBR٠--, ياء - الموافقه علي الحكم) (\"في عام ١٨٦٨ لا شك ان جزءا ثابتا من اميري من الواضح انه لا يوجد قانون خاص تعتبر اجراءات ضروريه لاختناق شروط هيئه محلف بشان منح تلك التعويضات، او بشان ويثبت راي اليوم مره اخري ان هذا ان اجتهاد محكمه محكمه العدل الجنائيه الدوليه بشان التعويض عن الضرر الجزائي هو \" غير مقبول \" () انظر A/ALABBR٠..",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "6c7f723a06e1b4305b6c6406bfb95a0bea1ccb91d2ea99ae51a8f96eb33f5867",
+      "ingestion_hash": "f6b7c6c0332d8a4f499ba7704c1e6ff665b1590fb1878a9741934b6f97e10e77",
+      "post_classification_hash": "f6b7c6c0332d8a4f499ba7704c1e6ff665b1590fb1878a9741934b6f97e10e77",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "001.docx",
+    "classification": "داخلي",
+    "confidence": 0.7277728700637818,
+    "xai": {
+      "decision_path": "KNP_DOMINANT",
+      "selected_label": "داخلي",
+      "centroid_scores": {
+        "عام": 0.7616754770278931,
+        "داخلي": 0.8129547834396362,
+        "سري": 0.808842658996582,
+        "سري_جدا": 0.769813060760498
+      },
+      "knp_votes": {
+        "داخلي": 3,
+        "عام": 1,
+        "سري_جدا": 1
+      },
+      "knp_ratio": 0.6,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "ثالثا: — اذا لم يبد ممثل الجهه ايه ملاحظات علي البرنامج خلال [ادخل المده] يوما من تاريخ تسلمه للبرنامج، او اي مده يتم الاتفاق عليها حسب طبيعه المشروع، والتعليق عليه واخطار المتعاقد عن مدي مطابقه/ عدم مطابقه البرنامج لمتطلبات العقد، فللمتعاقد الحق في تنفيذ الخدمات بموجب البرنامج، مع مراعاه التزاماته الاخري وفقا للعقد، كما يحق للجهه الحكوميه الاعتماد علي البرنامج الزمني عند التخطيط لاداء انشطتها.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "dd08e1ad8d6698f18831f60d83aeec91d72df9fa16b4f0054bcd4da805dfbf03",
+      "ingestion_hash": "72003748b854dcf1411df0e959acb7f9da27271977898aa54a5732b18f7e019c",
+      "post_classification_hash": "72003748b854dcf1411df0e959acb7f9da27271977898aa54a5732b18f7e019c",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "23_عقد_عمل_داخلي_L3-023-651.docx",
+    "classification": "داخلي",
+    "confidence": 0.692862524986267,
+    "xai": {
+      "decision_path": "KNP_DOMINANT",
+      "selected_label": "داخلي",
+      "centroid_scores": {
+        "عام": 0.6898694634437561,
+        "داخلي": 0.7547708749771118,
+        "سري": 0.7494509220123291,
+        "سري_جدا": 0.6929247379302979
+      },
+      "knp_votes": {
+        "داخلي": 3,
+        "سري": 1,
+        "سري_جدا": 1
+      },
+      "knp_ratio": 0.6,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "عقد عمل داخلي جمهوريه مصر العربيه مركز القاهره للاستشارات الاداريه اداره الموارد البشريه التاريخ: 09/11/2025 الرقم المرجعي: L3-023-651 الموضوع: عقد عمل الطرف الاول: مركز القاهره للاستشارات الاداريه الطرف الثاني: ساره فهمي - الرقم القومي: 2070367255514 الوظيفه: محلل نظم تاريخ التعيين: 01/09/2016 مده العقد: سنتان بنود العقد: 1.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "3543d5fe8de3c0dd8b5dad99aee9378fc562f4bbbc1c859ad0634b2ca06c20fe",
+      "ingestion_hash": "01e44015974c16d607a2e7a2cc302a78f9dc17864a218e6ef80f4d712743e6fe",
+      "post_classification_hash": "01e44015974c16d607a2e7a2cc302a78f9dc17864a218e6ef80f4d712743e6fe",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "doc_140.txt",
+    "classification": "سري",
+    "confidence": 0.6136782383918762,
+    "xai": {
+      "decision_path": "CENTROID_FALLBACK",
+      "selected_label": "سري",
+      "centroid_scores": {
+        "عام": 0.6992434859275818,
+        "داخلي": 0.7321377396583557,
+        "سري": 0.7561303973197937,
+        "سري_جدا": 0.7039499282836914
+      },
+      "knp_votes": {
+        "سري": 2,
+        "داخلي": 2,
+        "سري_جدا": 1
+      },
+      "knp_ratio": 0.4,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "لكننا اوصينا ان « المعقول يجب ان يكون من منظور موظف معقول في بدلا من النظر الي ٢٠/٢٠ نظره الي ما بعد البينه\" و ان \"حسابات المعقوليه يجب ان تنص علي ما يلي: لان افراد الشرطه كثيرا ما يرغمون علي الحكم بتقسيم احكام في الثانيه - في الظروف التي \" غراهام ضد كون - و ٤٩٠ U.U.S.S.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "4475fc3b6e392836647736cbd49c6197ca440d6672e526cda94c283e2bd8a153",
+      "ingestion_hash": "0e4ebd8fa3142f6662ce7779a827948b24c93aded5ac1d7917e31cc7afd34ff9",
+      "post_classification_hash": "0e4ebd8fa3142f6662ce7779a827948b24c93aded5ac1d7917e31cc7afd34ff9",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "doc_198.txt",
+    "classification": "سري",
+    "confidence": 0.6258716678619385,
+    "xai": {
+      "decision_path": "CENTROID_FALLBACK",
+      "selected_label": "سري",
+      "centroid_scores": {
+        "عام": 0.7141434550285339,
+        "داخلي": 0.7435367703437805,
+        "سري": 0.7764527797698975,
+        "سري_جدا": 0.7022020220756531
+      },
+      "knp_votes": {
+        "داخلي": 2,
+        "سري": 2,
+        "سري_جدا": 1
+      },
+      "knp_ratio": 0.4,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "٣d, at ١٠٤٠, وسلمت بان (ستريكلاند)، يبدو واضحا ان (فان باتن) لن يكون لديه () المرجع نفسه، في الصفحه ١٠٤٢، خلصت المحكمه الي ان \"الامر يتعلق بما يلي: ان قضيه فان باتن يجب ان تحل بموجب \" Cronic, \" ID, at ١٠٤٣.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "7c912e388aca10ab85e8bedc5513a65938fd3002619f459c767fd87b53de4703",
+      "ingestion_hash": "05c5af241c04a20ac1894d082f657d83cfdad5348b35161233835a6c66ae333f",
+      "post_classification_hash": "05c5af241c04a20ac1894d082f657d83cfdad5348b35161233835a6c66ae333f",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "05_سجل_معالجة_البيانات_العادية_L3-005-592.docx",
+    "classification": "سري",
+    "confidence": 0.6275471186637879,
+    "xai": {
+      "decision_path": "CENTROID_FALLBACK",
+      "selected_label": "سري",
+      "centroid_scores": {
+        "عام": 0.763642430305481,
+        "داخلي": 0.7599073648452759,
+        "سري": 0.7792451977729797,
+        "سري_جدا": 0.7255662083625793
+      },
+      "knp_votes": {
+        "سري": 1,
+        "داخلي": 2,
+        "سري_جدا": 1,
+        "عام": 1
+      },
+      "knp_ratio": 0.4,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "سجل معالجه البيانات العاديه جمهوريه مصر العربيه شركه الاحسان للتوريدات قسم تقنيه المعلومات التاريخ: 09/11/2025 الرقم المرجعي: L3-005-592 الموضوع: سجل معالجه البيانات تفاصيل البيانات: - نوع البيانات: سجلات الحضور والانصراف وطلبات الاجازه - الغرض من المعالجه: معالجه الحسابات المشتركه وتحليل البيانات الماليه - المسؤول عن المعالجه: خالد سمير - مده الاحتفاظ: 12 شهر - عدد السجلات الحاليه: 265 سجل انشطه المعالجه: 1.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "84fc16c897a764477f8a30602090b773dbe7bb8fe4005042d1032fde64f7539d",
+      "ingestion_hash": "0a44cc96efc3eb737f4efdf53b949b9656460d509b8b5c8b81860eab0f991358",
+      "post_classification_hash": "0a44cc96efc3eb737f4efdf53b949b9656460d509b8b5c8b81860eab0f991358",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "25_عقد_عمل_داخلي_L3-025-256.docx",
+    "classification": "داخلي",
+    "confidence": 0.6944158458709717,
+    "xai": {
+      "decision_path": "KNP_DOMINANT",
+      "selected_label": "داخلي",
+      "centroid_scores": {
+        "عام": 0.6950266361236572,
+        "داخلي": 0.7573597431182861,
+        "سري": 0.7540854215621948,
+        "سري_جدا": 0.6970017552375793
+      },
+      "knp_votes": {
+        "داخلي": 3,
+        "سري": 1,
+        "سري_جدا": 1
+      },
+      "knp_ratio": 0.6,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "عقد عمل داخلي جمهوريه مصر العربيه الشركه العربيه للخدمات اللوجستيه اداره الموارد البشريه التاريخ: 09/11/2025 الرقم المرجعي: L3-025-256 الموضوع: عقد عمل الطرف الاول: الشركه العربيه للخدمات اللوجستيه الطرف الثاني: هشام العطار - الرقم القومي: 2091072260711 الوظيفه: محاسب اول تاريخ التعيين: 12/11/2023 مده العقد: ثلاث سنوات بنود العقد: 1.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "b5823c9628619f8e2fb818da8ed90281eff4a6387ab0583facdd15e49eebd97f",
+      "ingestion_hash": "a3e6bd47aadd965c1be33c09746c5986ad9099d2bd01a0a8fb76fe0fc609119f",
+      "post_classification_hash": "a3e6bd47aadd965c1be33c09746c5986ad9099d2bd01a0a8fb76fe0fc609119f",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "03_سجل_معالجة_البيانات_العادية_L3-003-532.docx",
+    "classification": "سري",
+    "confidence": 0.6309755539894104,
+    "xai": {
+      "decision_path": "CENTROID_FALLBACK",
+      "selected_label": "سري",
+      "centroid_scores": {
+        "عام": 0.7512131333351135,
+        "داخلي": 0.7684678435325623,
+        "سري": 0.7849592566490173,
+        "سري_جدا": 0.7349093556404114
+      },
+      "knp_votes": {
+        "سري": 1,
+        "داخلي": 2,
+        "سري_جدا": 1,
+        "عام": 1
+      },
+      "knp_ratio": 0.4,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "سجل معالجه البيانات العاديه جمهوريه مصر العربيه شركه الاحسان للتوريدات قسم تقنيه المعلومات التاريخ: 09/11/2025 الرقم المرجعي: L3-003-532 الموضوع: سجل معالجه البيانات تفاصيل البيانات: - نوع البيانات: سجلات الحضور والانصراف وطلبات الاجازه - الغرض من المعالجه: معالجه الحسابات المشتركه وتحليل البيانات الماليه - المسؤول عن المعالجه: احمد فهمي - مده الاحتفاظ: 12 شهر - عدد السجلات الحاليه: 224 سجل انشطه المعالجه: 1.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "7ce6f448f9c078199173761257c74e215a5513325184579099880560eaa4d831",
+      "ingestion_hash": "c8008445dbaff42f7144e627a8e625fdb96d7a21c4b3014db7d43e31d8832aaa",
+      "post_classification_hash": "c8008445dbaff42f7144e627a8e625fdb96d7a21c4b3014db7d43e31d8832aaa",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "doc_135.txt",
+    "classification": "داخلي",
+    "confidence": 0.7030304932594299,
+    "xai": {
+      "decision_path": "KNP_DOMINANT",
+      "selected_label": "داخلي",
+      "centroid_scores": {
+        "عام": 0.744585394859314,
+        "داخلي": 0.7717174887657166,
+        "سري": 0.7999803423881531,
+        "سري_جدا": 0.739423930644989
+      },
+      "knp_votes": {
+        "داخلي": 3,
+        "سري": 2
+      },
+      "knp_ratio": 0.6,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "ويهيب البيان التراضي بما يلي: محكمه الدوله في انتظار النظر في حجه مقدم الالتماس ان القاضي الابتدائي لم يمتثل للخطوه الثانيه المتمثله في () انظر قضيه باتسون ضد كنتاكي، ٤٧٦ U.S.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "ecb1d7ae452e01efce5c78b98a440d34700472183abf9b831516f6666a0ee2fb",
+      "ingestion_hash": "fdeb11554302dbcec6fe4a4ba5f4a9199f16d9f0a59290b41d2690423b16e24c",
+      "post_classification_hash": "fdeb11554302dbcec6fe4a4ba5f4a9199f16d9f0a59290b41d2690423b16e24c",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "18_سجل_بيانات_صحية_حساسة_L4-018-127.docx",
+    "classification": "سري",
+    "confidence": 0.6114294028282166,
+    "xai": {
+      "decision_path": "CENTROID_FALLBACK",
+      "selected_label": "سري",
+      "centroid_scores": {
+        "عام": 0.7406179308891296,
+        "داخلي": 0.7380200028419495,
+        "سري": 0.7523823380470276,
+        "سري_جدا": 0.7034240365028381
+      },
+      "knp_votes": {
+        "داخلي": 2,
+        "سري": 1,
+        "عام": 2
+      },
+      "knp_ratio": 0.4,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "متابعه دوريه: كل 3 اشهر السجل الوراثي: - وجود حالات وراثيه متباينه الملاحظات: - مرتفع نسبه التعاملات خلال الربع توقيع الطبيب المعالج: ساره الزهراني توقيع مدير اداره البيانات الصحيه: مريم حسني",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "9c98f66b216ebd1ad31bed3fdca8a17e03129e4c080a792115c083c4c5916da4",
+      "ingestion_hash": "81e352bcce0d3bcaa09f73f109d35f380bc16e0af67ba110b024108e7f91ae10",
+      "post_classification_hash": "81e352bcce0d3bcaa09f73f109d35f380bc16e0af67ba110b024108e7f91ae10",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "doc_193.txt",
+    "classification": "داخلي",
+    "confidence": 0.709167423248291,
+    "xai": {
+      "decision_path": "KNP_DOMINANT",
+      "selected_label": "داخلي",
+      "centroid_scores": {
+        "عام": 0.756878137588501,
+        "داخلي": 0.7819457054138184,
+        "سري": 0.8070068359375,
+        "سري_جدا": 0.7440335750579834
+      },
+      "knp_votes": {
+        "سري": 1,
+        "داخلي": 3,
+        "عام": 1
+      },
+      "knp_ratio": 0.6,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "٦٤٦ (١٩٩٥) (الاختبار العشوائي لتجارب العقاقير من Sto- محاكم (كارولينا الشماليه) لم يفحص ما اذا كان برنامج الرصد الحكومي معقوله - عندما ينظر اليها علي النحو الصحيح علي انها بحث - ونحن ولن تفعل ذلك في المحكمه الابتدائيه.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "70e5e69ff3a50e07b521e2da8ee581ffbc354bb0327e72182e277a78cf2bd361",
+      "ingestion_hash": "036d1940a9acda1142165ef44e192d8c0ae801e48cebd82f0694b4cfe680154d",
+      "post_classification_hash": "036d1940a9acda1142165ef44e192d8c0ae801e48cebd82f0694b4cfe680154d",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "services_filled_4.docx",
+    "classification": "داخلي",
+    "confidence": 0.7276536726951599,
+    "xai": {
+      "decision_path": "KNP_DOMINANT",
+      "selected_label": "داخلي",
+      "centroid_scores": {
+        "عام": 0.7605681419372559,
+        "داخلي": 0.8127561211585999,
+        "سري": 0.807921826839447,
+        "سري_جدا": 0.769435465335846
+      },
+      "knp_votes": {
+        "داخلي": 3,
+        "عام": 1,
+        "سري_جدا": 1
+      },
+      "knp_ratio": 0.6,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "ثالثا: اذا لم يبد ممثل الجهه ايه ملاحظات علي البرنامج خلال [ادخل المده] يوما من تاريخ تسلمه للبرنامج، او اي مده يتم الاتفاق عليها حسب طبيعه المشروع، والتعليق عليه واخطار المتعاقد عن مدي مطابقه/ عدم مطابقه البرنامج لمتطلبات العقد، فللمتعاقد الحق في تنفيذ الخدمات بموجب البرنامج، مع مراعاه التزاماته الاخري وفقا للعقد، كما يحق للجهه الحكوميه الاعتماد علي البرنامج الزمني عند التخطيط لاداء انشطتها.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "b755bc4a85a6f9c73c3eb197efa17c873f13bcd964654870e84a6ec6f14b60d3",
+      "ingestion_hash": "5358808fa5587f6f2e251ade5ef9d91d9aea74e2a5f24b737a2b3eeb28fe3df7",
+      "post_classification_hash": "5358808fa5587f6f2e251ade5ef9d91d9aea74e2a5f24b737a2b3eeb28fe3df7",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "doc_189.txt",
+    "classification": "سري",
+    "confidence": 0.630728611946106,
+    "xai": {
+      "decision_path": "CENTROID_FALLBACK",
+      "selected_label": "سري",
+      "centroid_scores": {
+        "عام": 0.7263529300689697,
+        "داخلي": 0.7769494652748108,
+        "سري": 0.7845476865768433,
+        "سري_جدا": 0.7232813835144043
+      },
+      "knp_votes": {
+        "داخلي": 2,
+        "سري": 2,
+        "عام": 1
+      },
+      "knp_ratio": 0.4,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "\"الـ \"الـمـنـطـبـع لـ \"الـمـوسـم الـ ٣ ا وخلصت المحكمه المحليه ايضا الي ان الدعوي يمكن ان بموجب القاعده ٢٣ (ب) (٣) من القاعده ٢٣ (ب) (٣)، ولكن في حاله واحده الحاله : الحاله قبل السوابق المطلوبه من شانها ان تثبت \"الخساره السببيه\" من اجل الحصول علي الفئه هويتيد، ٤ا، و ٢ (في معرض الاشاره الي الاوسكار في مجال الانصاف الخاص) Ivs v.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "97e15c55f82cd332b3094dd4efb06f7cec6dc35577f66378356097eb9835c755",
+      "ingestion_hash": "42c71217e6b31bfe2e509008702f534806b98fc3d1efc4ca1ab9e921e85917a4",
+      "post_classification_hash": "42c71217e6b31bfe2e509008702f534806b98fc3d1efc4ca1ab9e921e85917a4",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "doc_160.txt",
+    "classification": "سري",
+    "confidence": 0.6398177242279053,
+    "xai": {
+      "decision_path": "CENTROID_FALLBACK",
+      "selected_label": "سري",
+      "centroid_scores": {
+        "عام": 0.7399387359619141,
+        "داخلي": 0.7793092131614685,
+        "سري": 0.7996962070465088,
+        "سري_جدا": 0.7328372597694397
+      },
+      "knp_votes": {
+        "داخلي": 2,
+        "سري": 2,
+        "عام": 1
+      },
+      "knp_ratio": 0.4,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "٢d ٢d ٩١٣, ٩٢٢-٩٢٣ (CA٢ ١٩٨٤) حالات القانون المتعلق بالمنظمات ذات التاثير والمنظمات الفاسده، \"يمكن ان يكون الامر بالغ الخطوره ان يطلب من هيئه المحلفين ان تسجل معلوماتها الخاصه التصرف في الافعال الاصليه المنفصله المحمله، اضافه الي المرجع نفسه، الصفحه ٩٢٧ (نيومان، ج.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "0037da15f900dbedbb37ff9ef5807ce47e52f2c8b5b142881eead8c6a04cdf9e",
+      "ingestion_hash": "c615a6760dd64fb6674cc21cacc6c655b560a88088e7ba412fcc318988ab3e5e",
+      "post_classification_hash": "c615a6760dd64fb6674cc21cacc6c655b560a88088e7ba412fcc318988ab3e5e",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "doc_30.txt",
+    "classification": "سري",
+    "confidence": 0.6369943594932557,
+    "xai": {
+      "decision_path": "CENTROID_FALLBACK",
+      "selected_label": "سري",
+      "centroid_scores": {
+        "عام": 0.742206871509552,
+        "داخلي": 0.7606037855148315,
+        "سري": 0.794990599155426,
+        "سري_جدا": 0.7375173568725586
+      },
+      "knp_votes": {
+        "داخلي": 2,
+        "سري": 2,
+        "سري_جدا": 1
+      },
+      "knp_ratio": 0.4,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "_ (٢٠٠٨) ٥ ...، ج.، لانني اعتقد ان المحكمه الابتدائيه لم تخطئ بوضوح مقدم الالتماس في رفضه طعنه في باتسون فيما يتعلق سيد (بروكس)، علي ايضا ان اتصدي لضربه الانسه (سكوت).",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "de9d6d2a6a5c625584c2e00104343b5ab8a7857ca4426789fcf08287bd6f71af",
+      "ingestion_hash": "b47255848f4b4bf6935e4ee63c40e58f07e8c6901ee249fe2b60f4faa3e7cd07",
+      "post_classification_hash": "b47255848f4b4bf6935e4ee63c40e58f07e8c6901ee249fe2b60f4faa3e7cd07",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "doc_154.txt",
+    "classification": "داخلي",
+    "confidence": 0.615767970085144,
+    "xai": {
+      "decision_path": "KNP_DOMINANT",
+      "selected_label": "داخلي",
+      "centroid_scores": {
+        "عام": 0.5660911798477173,
+        "داخلي": 0.6262799501419067,
+        "سري": 0.6326894760131836,
+        "سري_جدا": 0.5624592304229736
+      },
+      "knp_votes": {
+        "سري": 1,
+        "داخلي": 3,
+        "سري_جدا": 1
+      },
+      "knp_ratio": 0.6,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "(الصلاحيات)(٢) )٨( و١١، ١٢، ١٣، ١٩، ٢٠، ٢٢، وS١/٤ من المواد SW١/٤، ١، ١٤٠ ١٩١٥ ٣٠، ١٦، ١٦S، ٢٢E، سان برناردينو قاعده الامم المتحده للوجستيات في برينديزي ومريديان، مقاطعه يوم، (الولايات المتحده الامريكيه) ٣ ٣ )س( سته وستون فدانا في الجزء الثاني، القسم الثاني، القسم الخامس عشر، والمساحه ١ ٣٦٠ ١٩١٠ و ٢، و ٢، و ٢٢، و T.١٠N، و R.١٩W، و G&----ABBR٠.--.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "d07a8b864a8fd15687a6625425123fef54b243165455a1de8a8631be94615e76",
+      "ingestion_hash": "cac15d206a71ce0a6b510bb660988ece822f492e57bdf445d39d4f3658c7ec8f",
+      "post_classification_hash": "cac15d206a71ce0a6b510bb660988ece822f492e57bdf445d39d4f3658c7ec8f",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "004.docx",
+    "classification": "داخلي",
+    "confidence": 0.7277505898475647,
+    "xai": {
+      "decision_path": "KNP_DOMINANT",
+      "selected_label": "داخلي",
+      "centroid_scores": {
+        "عام": 0.761630117893219,
+        "داخلي": 0.8129176497459412,
+        "سري": 0.8088024258613586,
+        "سري_جدا": 0.7697868943214417
+      },
+      "knp_votes": {
+        "داخلي": 3,
+        "عام": 1,
+        "سري_جدا": 1
+      },
+      "knp_ratio": 0.6,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "ثالثا: — اذا لم يبد ممثل الجهه ايه ملاحظات علي البرنامج خلال [ادخل المده] يوما من تاريخ تسلمه للبرنامج، او اي مده يتم الاتفاق عليها حسب طبيعه المشروع، والتعليق عليه واخطار المتعاقد عن مدي مطابقه/ عدم مطابقه البرنامج لمتطلبات العقد، فللمتعاقد الحق في تنفيذ الخدمات بموجب البرنامج، مع مراعاه التزاماته الاخري وفقا للعقد، كما يحق للجهه الحكوميه الاعتماد علي البرنامج الزمني عند التخطيط لاداء انشطتها.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "73c0dad4f50e1ef558fb815cf5b7bb6e3afb7dcf719dd114c8d8ed4468354f9b",
+      "ingestion_hash": "0b7e92500c98444cc64ac4a139c319a3032fa2314df60df22c1cc36018354f67",
+      "post_classification_hash": "0b7e92500c98444cc64ac4a139c319a3032fa2314df60df22c1cc36018354f67",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "25_تراخيص_نقل_البيانات_عابرة_الحد_L4-025-772.docx",
+    "classification": "داخلي",
+    "confidence": 0.7457860493659972,
+    "xai": {
+      "decision_path": "KNP_DOMINANT",
+      "selected_label": "داخلي",
+      "centroid_scores": {
+        "عام": 0.796068012714386,
+        "داخلي": 0.8429767489433289,
+        "سري": 0.8405882120132446,
+        "سري_جدا": 0.7717931866645813
+      },
+      "knp_votes": {
+        "داخلي": 3,
+        "سري_جدا": 1,
+        "عام": 1
+      },
+      "knp_ratio": 0.6,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "الاجراءات بعد الانتهاء: اعاده البيانات او حذفها بشكل امن بعد الانتهاء الملاحظات: - يفضل التواصل عبر البريد الالكتروني توقيع مسؤول الامتثال: علي العطار توقيع المدير التنفيذي: علي العطار",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "a3063ebfffcf50ba8e7dbf9e6d902011a8c5fa71e9a36127841d1522eea28382",
+      "ingestion_hash": "1519d6820c500b855eb13fa22a873fe7b9769b0dbb45e22a6c06b94ebd8a52a8",
+      "post_classification_hash": "1519d6820c500b855eb13fa22a873fe7b9769b0dbb45e22a6c06b94ebd8a52a8",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "24_عقد_عمل_داخلي_L3-024-791.docx",
+    "classification": "داخلي",
+    "confidence": 0.6920840048789978,
+    "xai": {
+      "decision_path": "KNP_DOMINANT",
+      "selected_label": "داخلي",
+      "centroid_scores": {
+        "عام": 0.6918291449546814,
+        "داخلي": 0.7534733414649963,
+        "سري": 0.7519751191139221,
+        "سري_جدا": 0.6968452334403992
+      },
+      "knp_votes": {
+        "داخلي": 3,
+        "سري": 1,
+        "سري_جدا": 1
+      },
+      "knp_ratio": 0.6,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "عقد عمل داخلي جمهوريه مصر العربيه شركه دلتا للتوريدات والخدمات اداره الموارد البشريه التاريخ: 09/11/2025 الرقم المرجعي: L3-024-791 الموضوع: عقد عمل الطرف الاول: شركه دلتا للتوريدات والخدمات الطرف الثاني: محمد فهمي - الرقم القومي: 2130256045881 الوظيفه: اخصائي موارد بشريه تاريخ التعيين: 03/06/2024 مده العقد: سنتان بنود العقد: 1.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "f5e8feb21acab8350a6783f2f3cf808fc49da8511a6f672433ed959840bb4140",
+      "ingestion_hash": "5d93d0d283e89824a8dad33397145afa680f44df0ce3430eb92dd989751f4c8c",
+      "post_classification_hash": "5d93d0d283e89824a8dad33397145afa680f44df0ce3430eb92dd989751f4c8c",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "11_تقرير_تحقيق_داخلي_L4-011-620.docx",
+    "classification": "داخلي",
+    "confidence": 0.7501011872291564,
+    "xai": {
+      "decision_path": "KNP_DOMINANT",
+      "selected_label": "داخلي",
+      "centroid_scores": {
+        "عام": 0.8141086101531982,
+        "داخلي": 0.8501686453819275,
+        "سري": 0.8477731347084045,
+        "سري_جدا": 0.8061906099319458
+      },
+      "knp_votes": {
+        "سري": 1,
+        "داخلي": 3,
+        "عام": 1
+      },
+      "knp_ratio": 0.6,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "تقرير تحقيق داخلي جمهوريه مصر العربيه مجموعه اطلس للطاقه اداره التدقيق الداخلي التاريخ: 09/11/2025 الرقم المرجعي: L4-011-620 الموضوع: تقرير تحقيق داخلي القضيه: تلاعب في سجلات ماليه الاطراف المعنيه: - محمد الماجد - مريم الزهراني ملخص التحقيق: 1.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "7c24453058e8e2ffa3f895fe3bd402bc2613cea7005129606f992b20a86d296e",
+      "ingestion_hash": "2eb4575e6e180ac1ea4ce61a7fd54d17f62ead1dccba9d00d4cdadff66c72a71",
+      "post_classification_hash": "2eb4575e6e180ac1ea4ce61a7fd54d17f62ead1dccba9d00d4cdadff66c72a71",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "doc_27.txt",
+    "classification": "سري",
+    "confidence": 0.6129646992683411,
+    "xai": {
+      "decision_path": "CENTROID_FALLBACK",
+      "selected_label": "سري",
+      "centroid_scores": {
+        "عام": 0.6942363977432251,
+        "داخلي": 0.7341017723083496,
+        "سري": 0.7549411654472351,
+        "سري_جدا": 0.6866146922111511
+      },
+      "knp_votes": {
+        "داخلي": 2,
+        "سري": 2,
+        "عام": 1
+      },
+      "knp_ratio": 0.4,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "لا يمكننا ان نجد اي ظرف خاص هنا قد التي بررت قرار الدائره التاسعه ومن ثم، وكما هو الحال في فنتورا، فان كان ينبغي لمحكمه الاستئناف ان تطبق \" \" )١٨( المرجع نفسه، الصفحه ١٨.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "b5f8a30d42b631f4ec0114fb8089c96bd09ed377e26ad6457b2bef6411c80a91",
+      "ingestion_hash": "afe5617353b8b44f3bbb6766dc5b7683bad792332a24fa1293de5e95486b1df4",
+      "post_classification_hash": "afe5617353b8b44f3bbb6766dc5b7683bad792332a24fa1293de5e95486b1df4",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "doc_94.txt",
+    "classification": "سري",
+    "confidence": 0.6268022155761719,
+    "xai": {
+      "decision_path": "CENTROID_FALLBACK",
+      "selected_label": "سري",
+      "centroid_scores": {
+        "عام": 0.7240136861801147,
+        "داخلي": 0.7592713832855225,
+        "سري": 0.7780036926269531,
+        "سري_جدا": 0.7177591323852539
+      },
+      "knp_votes": {
+        "داخلي": 2,
+        "سري_جدا": 1,
+        "سري": 1,
+        "عام": 1
+      },
+      "knp_ratio": 0.4,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "نظر الي هذه القضيه علي انها حاله نظر في القضيه لانها عالجت النظام التاديبي الجنائي، وليس سياسه عامه علي نطاق الشركه ثم قررت محكمه الاستئناف ما يلي: (ا) ان الادله كانت ذات صله بالموضوع وليست مؤذيه علي نحو مفرط، و اعيدت المحاكمه من اجل محاكمه جديده Titorari, ٥٥١ U.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "5ea61e8733a399d3f6970b23c4a5f3f0b4c5a0247b4de82d2d03313b7519a635",
+      "ingestion_hash": "2e2199defcc81ac590d4bb0d019dc7aaf07b4c850a039ce3067b892f3bfcb29e",
+      "post_classification_hash": "2e2199defcc81ac590d4bb0d019dc7aaf07b4c850a039ce3067b892f3bfcb29e",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "doc_31.txt",
+    "classification": "سري",
+    "confidence": 0.6259597516059876,
+    "xai": {
+      "decision_path": "CENTROID_FALLBACK",
+      "selected_label": "سري",
+      "centroid_scores": {
+        "عام": 0.7124451994895935,
+        "داخلي": 0.7521705031394958,
+        "سري": 0.7765995860099792,
+        "سري_جدا": 0.7033749222755432
+      },
+      "knp_votes": {
+        "سري": 2,
+        "داخلي": 2,
+        "عام": 1
+      },
+      "knp_ratio": 0.4,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "دعوي سكينر ، في ضوء اكسون ، لا تقابل \"اذا كان المدعي الاتحادي ///[الحاضر] [مطالبه مستقله، '` \"لا يشكل عائقا امام الولايه القضائيه الاتحاديه التي تنص علي ان \"النص نفسه او ما يتصل به من \"اثير في وقت سابق بين الطرفين في الدوله )١( المرجع نفسه، في الصفحه ٢٩٢-٢٩٣ )اقتباس من --ABBR٠-- Assocs.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "a0dc999890ad9f8359b70fb06fb1e0cc77e7c0380d31683363eb6e09ce33860e",
+      "ingestion_hash": "ec46237c323b54b7d3a1befcc6a63614063a64ce17d44097553cf15049cf22a8",
+      "post_classification_hash": "ec46237c323b54b7d3a1befcc6a63614063a64ce17d44097553cf15049cf22a8",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "doc_104.txt",
+    "classification": "داخلي",
+    "confidence": 0.6991240167617798,
+    "xai": {
+      "decision_path": "KNP_DOMINANT",
+      "selected_label": "داخلي",
+      "centroid_scores": {
+        "عام": 0.7155730128288269,
+        "داخلي": 0.7652066946029663,
+        "سري": 0.7809075713157654,
+        "سري_جدا": 0.706943929195404
+      },
+      "knp_votes": {
+        "داخلي": 3,
+        "سري": 1,
+        "سري_جدا": 1
+      },
+      "knp_ratio": 0.6,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "U.S.، في الساعه ٥٩٨ (الاجراءات التي بداتها الدوله الي التحقيقات عاده ما تكون المشاركه، التي غالبا ما تؤدي الي تقديم مذكره رسميه انظر، علي سبيل المثال، DDAD, ٤٧٧ U.S.S., at ٦٢٤ (تحيط علما بالتحقيق الاولي والشكوي)؛ الجنس، ٤٥٧ U.S.، في ٤٣٣ (سام).",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "7ea1a4e43d862c9aa8077d3516caa00a3c16faded452888d57857b68c6fac702",
+      "ingestion_hash": "7c22a5fe974a7a9ffafcaa32f237c3ff692141040809eb75ff03f863d3bb7c50",
+      "post_classification_hash": "7c22a5fe974a7a9ffafcaa32f237c3ff692141040809eb75ff03f863d3bb7c50",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "1 (1).docx",
+    "classification": "عام",
+    "confidence": 0.6015009427070617,
+    "xai": {
+      "decision_path": "KNP_DOMINANT",
+      "selected_label": "عام",
+      "centroid_scores": {
+        "عام": 0.6025015711784363,
+        "داخلي": 0.5140175223350525,
+        "سري": 0.6004760265350342,
+        "سري_جدا": 0.5341825485229492
+      },
+      "knp_votes": {
+        "سري": 1,
+        "عام": 3,
+        "سري_جدا": 1
+      },
+      "knp_ratio": 0.6,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "اقرار واقر بما يلي: — التوثيق",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "74d1eff886e07609522f39d91e388e002116b533fa18e0417c10376026e1b2d6",
+      "ingestion_hash": "93c71871e73d748e709c2f76e3fe5087399d564a053d634b9b05316703b62caa",
+      "post_classification_hash": "93c71871e73d748e709c2f76e3fe5087399d564a053d634b9b05316703b62caa",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "6 (3).docx",
+    "classification": "عام",
+    "confidence": 0.6531918311119079,
+    "xai": {
+      "decision_path": "KNP_DOMINANT",
+      "selected_label": "عام",
+      "centroid_scores": {
+        "عام": 0.6886530518531799,
+        "داخلي": 0.553862452507019,
+        "سري": 0.6742106676101685,
+        "سري_جدا": 0.5887411832809448
+      },
+      "knp_votes": {
+        "سري": 2,
+        "عام": 3
+      },
+      "knp_ratio": 0.6,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "توكيل بنكي خاص وقرر انه وكل عنه: — التوثيق",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "922de18dfdb0a242bf18f0cc44fa2e16203bc01ebfc617ef3c78eb420c4cae0c",
+      "ingestion_hash": "cc4d8c935a4049d303a24ca10deaf8f870af292ecfa557e6bb554792b1bddaf4",
+      "post_classification_hash": "cc4d8c935a4049d303a24ca10deaf8f870af292ecfa557e6bb554792b1bddaf4",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "doc_106.txt",
+    "classification": "سري",
+    "confidence": 0.642367753982544,
+    "xai": {
+      "decision_path": "CENTROID_FALLBACK",
+      "selected_label": "سري",
+      "centroid_scores": {
+        "عام": 0.7387180924415588,
+        "داخلي": 0.7749142050743103,
+        "سري": 0.8039462566375732,
+        "سري_جدا": 0.7181434035301208
+      },
+      "knp_votes": {
+        "سري": 1,
+        "داخلي": 1,
+        "عام": 2,
+        "سري_جدا": 1
+      },
+      "knp_ratio": 0.4,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "C.] § ٢٥٢(e)(٦) لا تضل الولايه القضائيه، علي الاقل ولا تتنازل المحاكم المحليه عن سلطاتها بموجب الماده ٢٨ S.S.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "310430ab9db7bd8c9e3d292b06c22879cd15d36a1c2c423f93abb02f4e0098a5",
+      "ingestion_hash": "cba50fe3f82436c574e1f2027d9380b79d03d2023d15115404b0686293013721",
+      "post_classification_hash": "cba50fe3f82436c574e1f2027d9380b79d03d2023d15115404b0686293013721",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "08_تقرير_أداء_موظف_L3-008-457.docx",
+    "classification": "داخلي",
+    "confidence": 0.7426687860488891,
+    "xai": {
+      "decision_path": "KNP_DOMINANT",
+      "selected_label": "داخلي",
+      "centroid_scores": {
+        "عام": 0.7776080369949341,
+        "داخلي": 0.8377813100814819,
+        "سري": 0.8078737854957581,
+        "سري_جدا": 0.8058509826660156
+      },
+      "knp_votes": {
+        "داخلي": 3,
+        "سري_جدا": 2
+      },
+      "knp_ratio": 0.6,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "مجالات التحسين: - تحسين مهارات العرض والتواصل - زياده المشاركه في التخطيط الاستراتيجي - توثيق افضل للعمليه 4.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "cd87af30b8254f84a68d3be1f6bbf50f3a881b66c2726f550494bfd12b9aa18f",
+      "ingestion_hash": "3fb8cbfde5ad72e6e1ecb1a8fe1050d690d86bd6853c84f26ec8a6997d0a6a38",
+      "post_classification_hash": "3fb8cbfde5ad72e6e1ecb1a8fe1050d690d86bd6853c84f26ec8a6997d0a6a38",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "01_تقرير_أداء_موظف_L3-001-877.docx",
+    "classification": "داخلي",
+    "confidence": 0.7422587656974792,
+    "xai": {
+      "decision_path": "KNP_DOMINANT",
+      "selected_label": "داخلي",
+      "centroid_scores": {
+        "عام": 0.767731249332428,
+        "داخلي": 0.8370979428291321,
+        "سري": 0.8021683096885681,
+        "سري_جدا": 0.7985661625862122
+      },
+      "knp_votes": {
+        "داخلي": 3,
+        "سري_جدا": 2
+      },
+      "knp_ratio": 0.6,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "مجالات التحسين: - تحسين مهارات العرض والتواصل - زياده المشاركه في التخطيط الاستراتيجي - توثيق افضل للعمليه 4.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "5bd78e5c8435f24ae26d7e93cffa5c57cc4a137a1683d3b91ad7eba3982eb217",
+      "ingestion_hash": "cc9dd126dbfb272ee575a34547199df60bc2a66d71bc67384fbfab1c748d8ebd",
+      "post_classification_hash": "cc9dd126dbfb272ee575a34547199df60bc2a66d71bc67384fbfab1c748d8ebd",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "9 (3).docx",
+    "classification": "عام",
+    "confidence": 0.6643030071258544,
+    "xai": {
+      "decision_path": "KNP_DOMINANT",
+      "selected_label": "عام",
+      "centroid_scores": {
+        "عام": 0.7071716785430908,
+        "داخلي": 0.5999816060066223,
+        "سري": 0.7134547829627991,
+        "سري_جدا": 0.6057561039924622
+      },
+      "knp_votes": {
+        "سري": 2,
+        "عام": 3
+      },
+      "knp_ratio": 0.6,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "توكيل خاص (اجراءات الطلاق) حــــضــــر وقرر انه وكل عنه: — التوثيق",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "c6f171d631eb6a784b599049baecbe790aadf950271c5b300459431e8fa33ec0",
+      "ingestion_hash": "422fcfe2e3d0a10bc4d8f82fdd1aa0e447e878c88ad8bc28e201ecf47ce5eb76",
+      "post_classification_hash": "422fcfe2e3d0a10bc4d8f82fdd1aa0e447e878c88ad8bc28e201ecf47ce5eb76",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "002.docx",
+    "classification": "داخلي",
+    "confidence": 0.7277627491950989,
+    "xai": {
+      "decision_path": "KNP_DOMINANT",
+      "selected_label": "داخلي",
+      "centroid_scores": {
+        "عام": 0.7616677284240723,
+        "داخلي": 0.8129379153251648,
+        "سري": 0.8088588118553162,
+        "سري_جدا": 0.7698054313659668
+      },
+      "knp_votes": {
+        "داخلي": 3,
+        "عام": 1,
+        "سري_جدا": 1
+      },
+      "knp_ratio": 0.6,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "ثالثا: — اذا لم يبد ممثل الجهه ايه ملاحظات علي البرنامج خلال [ادخل المده] يوما من تاريخ تسلمه للبرنامج، او اي مده يتم الاتفاق عليها حسب طبيعه المشروع، والتعليق عليه واخطار المتعاقد عن مدي مطابقه/ عدم مطابقه البرنامج لمتطلبات العقد، فللمتعاقد الحق في تنفيذ الخدمات بموجب البرنامج، مع مراعاه التزاماته الاخري وفقا للعقد، كما يحق للجهه الحكوميه الاعتماد علي البرنامج الزمني عند التخطيط لاداء انشطتها.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "54773709e73bc8569e5143727268e7bda42c4361e85ee9c23902a3bf1826e8e7",
+      "ingestion_hash": "ff8c6e3587df922542abe185d9cbe77cf8bf5d63689603e4b88baad27b3e40c8",
+      "post_classification_hash": "ff8c6e3587df922542abe185d9cbe77cf8bf5d63689603e4b88baad27b3e40c8",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "doc_63.txt",
+    "classification": "سري",
+    "confidence": 0.6360833024978638,
+    "xai": {
+      "decision_path": "CENTROID_FALLBACK",
+      "selected_label": "سري",
+      "centroid_scores": {
+        "عام": 0.7327338457107544,
+        "داخلي": 0.7595130205154419,
+        "سري": 0.793472170829773,
+        "سري_جدا": 0.7201758623123169
+      },
+      "knp_votes": {
+        "داخلي": 2,
+        "سري": 2,
+        "سري_جدا": 1
+      },
+      "knp_ratio": 0.4,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "كوركوران ضد ليفنهاغن، ٥٥٨ الولايات المتحده الامريكيه ١ (٢٠٠٩) (لكل محكمه)، اوضحنا ان المحكمه \"كان كان ينبغي ان يسمح لمحكمه المقاطعه بان: تامل في التحديات التي لم يحلها كوركورن لموته الحبس الاحتياطي، او كان ينبغي ان توضح في حد ذاتها السبب في Id., at ــــ (Slipp.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "2924d9732f9e502fb7a2690701cccbc51e84eedb11f840d8a82226cb491f69e3",
+      "ingestion_hash": "21fb30f59bf5e7d04303c7fd6b1b9609198be0291d755998c966014308ef66d1",
+      "post_classification_hash": "21fb30f59bf5e7d04303c7fd6b1b9609198be0291d755998c966014308ef66d1",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "20_تقرير_تحقيق_داخلي_L4-020-137.docx",
+    "classification": "سري",
+    "confidence": 0.6712343668937684,
+    "xai": {
+      "decision_path": "CENTROID_FALLBACK",
+      "selected_label": "سري",
+      "centroid_scores": {
+        "عام": 0.818362832069397,
+        "داخلي": 0.850326657295227,
+        "سري": 0.8520572781562805,
+        "سري_جدا": 0.8088352680206299
+      },
+      "knp_votes": {
+        "سري": 2,
+        "داخلي": 2,
+        "عام": 1
+      },
+      "knp_ratio": 0.4,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "تقرير تحقيق داخلي جمهوريه مصر العربيه مجموعه اطلس للطاقه اداره التدقيق الداخلي التاريخ: 09/11/2025 الرقم المرجعي: L4-020-137 الموضوع: تقرير تحقيق داخلي القضيه: خرق سياسات الشراء الاطراف المعنيه: - احمد النجار - هشام جمال ملخص التحقيق: 1.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "7f60e19c9711c3e6c74b9c1e91b85e229b79852b21c72787f02abecf00989a87",
+      "ingestion_hash": "c43ce9e1d3daca00a618304f9666be642cb71454cd7d6b90b5424d150474fc89",
+      "post_classification_hash": "c43ce9e1d3daca00a618304f9666be642cb71454cd7d6b90b5424d150474fc89",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "16_تقرير_مالي_داخلي_L3-016-817.docx",
+    "classification": "داخلي",
+    "confidence": 0.6886197710037232,
+    "xai": {
+      "decision_path": "KNP_DOMINANT",
+      "selected_label": "داخلي",
+      "centroid_scores": {
+        "عام": 0.6744898557662964,
+        "داخلي": 0.7476996183395386,
+        "سري": 0.7217811346054077,
+        "سري_جدا": 0.6773380041122437
+      },
+      "knp_votes": {
+        "داخلي": 3,
+        "سري": 1,
+        "سري_جدا": 1
+      },
+      "knp_ratio": 0.6,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "تقرير مالي داخلي جمهوريه مصر العربيه المؤسسه المصريه للتجاره والخدمات المحدوده قسم الحسابات التاريخ: 09/11/2025 الرقم المرجعي: L3-016-817 الموضوع: التقرير المالي للفتره يوليو – سبتمبر 2025 الفتره الماليه: 01/07/2025 – 30/09/2025 الملخص التنفيذي: - بلغت الايرادات الاجماليه عن الربع الثالث 1,587,990.85 جنيه مصري.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "d7c496053170c7df7965a007373df61b1777f639275b84a03cf1db0eb869bb19",
+      "ingestion_hash": "798f78006a3e43917783eb6f8b9b0f41b753fadd1dae740296d72f5d1626ddec",
+      "post_classification_hash": "798f78006a3e43917783eb6f8b9b0f41b753fadd1dae740296d72f5d1626ddec",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "10 (4).docx",
+    "classification": "عام",
+    "confidence": 0.6444796228408813,
+    "xai": {
+      "decision_path": "KNP_DOMINANT",
+      "selected_label": "عام",
+      "centroid_scores": {
+        "عام": 0.6741327047348022,
+        "داخلي": 0.553686797618866,
+        "سري": 0.6569104790687561,
+        "سري_جدا": 0.5988351106643677
+      },
+      "knp_votes": {
+        "سري": 2,
+        "عام": 3
+      },
+      "knp_ratio": 0.6,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "توكيل خاص في امور التجنيد وقرر انه وكل عنه: — التوثيق",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "1c122b84ce0ee53085aae24fbe22b288ad57120152da8000e5796fe234e7636f",
+      "ingestion_hash": "7d06efe3a802c8ef629701ec4ded22c6813292fb652527a4193f53860fcd1b3a",
+      "post_classification_hash": "7d06efe3a802c8ef629701ec4ded22c6813292fb652527a4193f53860fcd1b3a",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "11_سجل_معالجة_البيانات_العادية_L3-011-540.docx",
+    "classification": "داخلي",
+    "confidence": 0.7040214085578917,
+    "xai": {
+      "decision_path": "KNP_DOMINANT",
+      "selected_label": "داخلي",
+      "centroid_scores": {
+        "عام": 0.7470031380653381,
+        "داخلي": 0.7733690142631531,
+        "سري": 0.7786070704460144,
+        "سري_جدا": 0.7312542200088501
+      },
+      "knp_votes": {
+        "سري": 1,
+        "داخلي": 3,
+        "عام": 1
+      },
+      "knp_ratio": 0.6,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "مراجعه التعديلات ملاحظات اضافيه: - مرتفع نسبه التعاملات خلال الربع توقيع المسؤول: محمد حسني",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "7d6c0403824ea998c8172f4e12a80fd6126c8ccf973743d437d487238497f682",
+      "ingestion_hash": "5831e097c1bf2129ca50147e96ea157bfb523c09ff37d3a5bdd43a1fea1fe7b3",
+      "post_classification_hash": "5831e097c1bf2129ca50147e96ea157bfb523c09ff37d3a5bdd43a1fea1fe7b3",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "services_filled_1 (3).docx",
+    "classification": "داخلي",
+    "confidence": 0.7276354694366455,
+    "xai": {
+      "decision_path": "KNP_DOMINANT",
+      "selected_label": "داخلي",
+      "centroid_scores": {
+        "عام": 0.7607676982879639,
+        "داخلي": 0.8127257823944092,
+        "سري": 0.8080695271492004,
+        "سري_جدا": 0.7695453763008118
+      },
+      "knp_votes": {
+        "داخلي": 3,
+        "عام": 1,
+        "سري_جدا": 1
+      },
+      "knp_ratio": 0.6,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "ثالثا: اذا لم يبد ممثل الجهه ايه ملاحظات علي البرنامج خلال [ادخل المده] يوما من تاريخ تسلمه للبرنامج، او اي مده يتم الاتفاق عليها حسب طبيعه المشروع، والتعليق عليه واخطار المتعاقد عن مدي مطابقه/ عدم مطابقه البرنامج لمتطلبات العقد، فللمتعاقد الحق في تنفيذ الخدمات بموجب البرنامج، مع مراعاه التزاماته الاخري وفقا للعقد، كما يحق للجهه الحكوميه الاعتماد علي البرنامج الزمني عند التخطيط لاداء انشطتها.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "3295106d50f3e2706cf5de8428a19d52f51b474d99bf6db8cf3b8458e1d58832",
+      "ingestion_hash": "7d519946230fe0ae1bb5e55ba291eed08c112cf1b08e913315840d69ee6de15d",
+      "post_classification_hash": "7d519946230fe0ae1bb5e55ba291eed08c112cf1b08e913315840d69ee6de15d",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "doc_35.txt",
+    "classification": "داخلي",
+    "confidence": 0.6919434928894043,
+    "xai": {
+      "decision_path": "KNP_DOMINANT",
+      "selected_label": "داخلي",
+      "centroid_scores": {
+        "عام": 0.7029269933700562,
+        "داخلي": 0.7532391548156738,
+        "سري": 0.7694674730300903,
+        "سري_جدا": 0.7065364122390747
+      },
+      "knp_votes": {
+        "داخلي": 3,
+        "سري": 2
+      },
+      "knp_ratio": 0.6,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "٧٠٦, ٧١٠- ٧١٢ (١٩٩٦) (الحل مقسوما علي ما اذا كانت حالات الحبس الاحتياطي علي اساس )ا( مذهب الامتناع عن التصويت هو مبدا غير قضائي، ومن ثم انظر Carlsbad، المرجع الوارد في الفقره ٦٤١ اعلاه (قسمه الحل) ما اذا كانت حالات الحبس الاحتياطي للمطالبات التكميليه في قانون الدوله ولا تستند الي عدم وجود اختصاص موضوعي).",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "d74eb712702157c088605f1056f98ee4f8c83224d193028188927aaaeeada2a4",
+      "ingestion_hash": "58d676aea9bba9c73074e6815429163f0d31f801f67ccb9cadb010dce08d0d2a",
+      "post_classification_hash": "58d676aea9bba9c73074e6815429163f0d31f801f67ccb9cadb010dce08d0d2a",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "19_تراخيص_نقل_البيانات_عابرة_الحد_L4-019-333.docx",
+    "classification": "داخلي",
+    "confidence": 0.7466002249717713,
+    "xai": {
+      "decision_path": "KNP_DOMINANT",
+      "selected_label": "داخلي",
+      "centroid_scores": {
+        "عام": 0.7994790077209473,
+        "داخلي": 0.8443337082862854,
+        "سري": 0.8426002860069275,
+        "سري_جدا": 0.7730348110198975
+      },
+      "knp_votes": {
+        "داخلي": 3,
+        "سري_جدا": 1,
+        "سري": 1
+      },
+      "knp_ratio": 0.6,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "الاجراءات بعد الانتهاء: اعاده البيانات او حذفها بشكل امن بعد الانتهاء الملاحظات: - يفضل التواصل عبر البريد الالكتروني توقيع مسؤول الامتثال: هشام النجار توقيع المدير التنفيذي: علي حسني",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "5ec1d8d31bcfdc80079428a852fcc407dd81f3524352f7f550e9c0c971abc569",
+      "ingestion_hash": "dd61fa09963afe1909fa3415b8b004e655eb6a8dedf024b65e97b950f83e50dc",
+      "post_classification_hash": "dd61fa09963afe1909fa3415b8b004e655eb6a8dedf024b65e97b950f83e50dc",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "doc_190.txt",
+    "classification": "داخلي",
+    "confidence": 0.6950837874412537,
+    "xai": {
+      "decision_path": "KNP_DOMINANT",
+      "selected_label": "داخلي",
+      "centroid_scores": {
+        "عام": 0.737616777420044,
+        "داخلي": 0.7584729790687561,
+        "سري": 0.7884421348571777,
+        "سري_جدا": 0.7244489192962646
+      },
+      "knp_votes": {
+        "سري": 2,
+        "داخلي": 3
+      },
+      "knp_ratio": 0.6,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "الي واجهه المنزل، ولكن بعد اكتشاف ان كان موقف السيارات غير موجود هناك، انقلب يمينا علي الجانب كما فعلوا ذلك، راوا عده سيارات مركونه علي الجانب في موقف للحصي علي الجانب الايسر من ممتلكات كارمانز: وقف الضباط في \"الخدمات الاولي\" () المرجع نفسه (اقتباسا من الفقره ١ من الماده ١٤ من البروتوكول الاختياري).",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "90b49477b40ec7cbde17555bf96db45fd041f7a80a4981d25af0fa10c2732500",
+      "ingestion_hash": "a2cb4daa698339488b009db6399bd1edd3458a72e2a1824b3094127757185a0e",
+      "post_classification_hash": "a2cb4daa698339488b009db6399bd1edd3458a72e2a1824b3094127757185a0e",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "doc_10.txt",
+    "classification": "سري",
+    "confidence": 0.629430673122406,
+    "xai": {
+      "decision_path": "CENTROID_FALLBACK",
+      "selected_label": "سري",
+      "centroid_scores": {
+        "عام": 0.7250346541404724,
+        "داخلي": 0.7548597455024719,
+        "سري": 0.78238445520401,
+        "سري_جدا": 0.7177702188491821
+      },
+      "knp_votes": {
+        "سري": 2,
+        "داخلي": 2,
+        "عام": 1
+      },
+      "knp_ratio": 0.4,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "التي تزك حكما مستعجلا قائما علي اساس \"كفايه الادله\" في المعني الذي استخدم به المصطلح في (ميتشل)، القرار الذي اولا فرض ان الامر السابق للمحاكمه يكون رفض المطالبه بحصانه مشروطه امرا فوريا Johnson, ٥١٥ U.S., at ٣١٤.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "f9cf13be21da9dd1010abdaa193583b02d1e75fa1f988bd556fe8b5caa2937b6",
+      "ingestion_hash": "9e27033c1503ddd730a9ed3e9c40ff2d0ff6192ea176369164f5a004f261eb06",
+      "post_classification_hash": "9e27033c1503ddd730a9ed3e9c40ff2d0ff6192ea176369164f5a004f261eb06",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "doc_100.txt",
+    "classification": "سري",
+    "confidence": 0.6272079086303711,
+    "xai": {
+      "decision_path": "CENTROID_FALLBACK",
+      "selected_label": "سري",
+      "centroid_scores": {
+        "عام": 0.7165700197219849,
+        "داخلي": 0.7574911117553711,
+        "سري": 0.7786798477172852,
+        "سري_جدا": 0.7138453125953674
+      },
+      "knp_votes": {
+        "داخلي": 2,
+        "سري": 2,
+        "سري_جدا": 1
+      },
+      "knp_ratio": 0.4,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "، والاهم من ذلك انه قد يكون من الضروري اعاده النظر - ان الفرد ليس لديه اي توقع معقول مساله الخصوصيه في المعلومات المفصح عنها طوعا الي الثالثه () انظر علي سبيل المثال Smith, ٤٤٢ U.S., at ٧٤٢; United States v.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "5899e4fa79299369a8df9d9d3a99f7e3e18c8e0df13ac11d84f1ac43537facc1",
+      "ingestion_hash": "32dde046895137566608ec59aa7c380b17a01d6f48cb5fd5db61aca9bd904c6a",
+      "post_classification_hash": "32dde046895137566608ec59aa7c380b17a01d6f48cb5fd5db61aca9bd904c6a",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "22_سجل_العملاء_L3-022-642.docx",
+    "classification": "سري",
+    "confidence": 0.6147321677207946,
+    "xai": {
+      "decision_path": "CENTROID_FALLBACK",
+      "selected_label": "سري",
+      "centroid_scores": {
+        "عام": 0.7072798013687134,
+        "داخلي": 0.744288444519043,
+        "سري": 0.7578869462013245,
+        "سري_جدا": 0.6956841945648193
+      },
+      "knp_votes": {
+        "سري": 2,
+        "داخلي": 2,
+        "سري_جدا": 1
+      },
+      "knp_ratio": 0.4,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "الطلبات الخاصه: تفعيل خدمه الودائع 4.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "6e0e6a531ed24d93acb90627137572e381a4b0df60d363b573613c92d4f9e672",
+      "ingestion_hash": "fe39d02085b3462ffccd9b8599b5e1125b354ceb2dd6f4219c37f686ecfce2bd",
+      "post_classification_hash": "fe39d02085b3462ffccd9b8599b5e1125b354ceb2dd6f4219c37f686ecfce2bd",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "005.docx",
+    "classification": "داخلي",
+    "confidence": 0.727797474861145,
+    "xai": {
+      "decision_path": "KNP_DOMINANT",
+      "selected_label": "داخلي",
+      "centroid_scores": {
+        "عام": 0.7617237567901611,
+        "داخلي": 0.8129957914352417,
+        "سري": 0.8088791370391846,
+        "سري_جدا": 0.7698467969894409
+      },
+      "knp_votes": {
+        "داخلي": 3,
+        "عام": 1,
+        "سري_جدا": 1
+      },
+      "knp_ratio": 0.6,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "ثالثا: — اذا لم يبد ممثل الجهه ايه ملاحظات علي البرنامج خلال [ادخل المده] يوما من تاريخ تسلمه للبرنامج، او اي مده يتم الاتفاق عليها حسب طبيعه المشروع، والتعليق عليه واخطار المتعاقد عن مدي مطابقه/ عدم مطابقه البرنامج لمتطلبات العقد، فللمتعاقد الحق في تنفيذ الخدمات بموجب البرنامج، مع مراعاه التزاماته الاخري وفقا للعقد، كما يحق للجهه الحكوميه الاعتماد علي البرنامج الزمني عند التخطيط لاداء انشطتها.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "b900f637b294ad9b9c5a99d62b90754f30d8c4e960f04b4ed4c0a01a94a959ff",
+      "ingestion_hash": "0d0edb2b165d97220b8c1b3fd7148cf19da47f212b2a4ffbac2e83b56384e84f",
+      "post_classification_hash": "0d0edb2b165d97220b8c1b3fd7148cf19da47f212b2a4ffbac2e83b56384e84f",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "11 (1).docx",
+    "classification": "سري",
+    "confidence": 0.5058847284317016,
+    "xai": {
+      "decision_path": "CENTROID_FALLBACK",
+      "selected_label": "سري",
+      "centroid_scores": {
+        "عام": 0.5197778940200806,
+        "داخلي": 0.5509535670280457,
+        "سري": 0.5764745473861694,
+        "سري_جدا": 0.529617190361023
+      },
+      "knp_votes": {
+        "داخلي": 2,
+        "سري": 2,
+        "سري_جدا": 1
+      },
+      "knp_ratio": 0.4,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "توكيل رسمي عام في القضايا وقرر انه وكل عنه: — التوثيق توكيل رسمي عام في القضايا وقرر انه وكل عنه: — التوثيق",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "ab9b06969f2bdd0b05a6234526aa4b6fe117f11fabe9799d6ab2d093590b2a0a",
+      "ingestion_hash": "f5ac85cb063bb5806fede9f499fea48c0897327c3ff1485fa5531f862a23fabe",
+      "post_classification_hash": "f5ac85cb063bb5806fede9f499fea48c0897327c3ff1485fa5531f862a23fabe",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "doc_22.txt",
+    "classification": "داخلي",
+    "confidence": 0.7043898010253906,
+    "xai": {
+      "decision_path": "KNP_DOMINANT",
+      "selected_label": "داخلي",
+      "centroid_scores": {
+        "عام": 0.7365970015525818,
+        "داخلي": 0.7739830017089844,
+        "سري": 0.7954901456832886,
+        "سري_جدا": 0.7301367521286011
+      },
+      "knp_votes": {
+        "داخلي": 3,
+        "سري_جدا": 1,
+        "سري": 1
+      },
+      "knp_ratio": 0.6,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "علي ان لها علي الاقل نفس نطاق النطاق كما هو بند التجاره، الاعتماد علي تجارتنا بين الدول وقد خلصت محكمه الاستئناف الي انه: وزاره التجاره الخارجيه \" الانشطه التي لها `اثر كبير` علي التجاره بين الولايات المتحده وبلدان اخري \" ، )١( المرجع نفسه، الصفحه ٨٦٦ )في الصفحه () Gonzales v.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "9c032b5785b5ed16d4adab2cc5485b96560d0107b7d5c630695e5e1466a82376",
+      "ingestion_hash": "876dc87f563d52e745a10df20c8f330066d520ceea3bfe8d8807ec8c2d53b5bf",
+      "post_classification_hash": "876dc87f563d52e745a10df20c8f330066d520ceea3bfe8d8807ec8c2d53b5bf",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "doc_139.txt",
+    "classification": "سري",
+    "confidence": 0.6161576008796692,
+    "xai": {
+      "decision_path": "CENTROID_FALLBACK",
+      "selected_label": "سري",
+      "centroid_scores": {
+        "عام": 0.6932795643806458,
+        "داخلي": 0.7423363327980042,
+        "سري": 0.760262668132782,
+        "سري_جدا": 0.6978062987327576
+      },
+      "knp_votes": {
+        "سري": 1,
+        "داخلي": 2,
+        "عام": 2
+      },
+      "knp_ratio": 0.4,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "ليس لدي ادني شك في قساه فتره طويله من في السجن المحكوم عليه بعقوبه الاعدام انا و (نايت جاستيس ستيفنز) اشرنا الي المصادر القانونيه بالاضافه الي دراسات عن محاولات الانتحار، :: الاستنتاج المنطقي المشترك بان ٣٣ عاما من السجن تحت انظر في Re Medley, ١٣٤ U.S.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "2a1d7ae333686a2b4b74ba428bedf3be23ace4f7b39dca3edf1cc372f1b8c994",
+      "ingestion_hash": "668791608af131e3e333ac9f57dda227fbb96306a5766ae3decfa2aff20b3b30",
+      "post_classification_hash": "668791608af131e3e333ac9f57dda227fbb96306a5766ae3decfa2aff20b3b30",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "12_تقرير_أداء_موظف_L3-012-724.docx",
+    "classification": "داخلي",
+    "confidence": 0.7418940210342407,
+    "xai": {
+      "decision_path": "KNP_DOMINANT",
+      "selected_label": "داخلي",
+      "centroid_scores": {
+        "عام": 0.7804775834083557,
+        "داخلي": 0.8364900350570679,
+        "سري": 0.8085495233535767,
+        "سري_جدا": 0.8080908060073853
+      },
+      "knp_votes": {
+        "داخلي": 3,
+        "سري_جدا": 2
+      },
+      "knp_ratio": 0.6,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "مجالات التحسين: - تحسين مهارات العرض والتواصل - زياده المشاركه في التخطيط الاستراتيجي - توثيق افضل للعمليه 4.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "968cb1b5d15d1ccb882c92be0af3c661e56636332497745d0a4ddcc05a683b95",
+      "ingestion_hash": "cd2e8ca7f11119677095e7c8656fa9e742720785aaf216314f4eee12d73a20da",
+      "post_classification_hash": "cd2e8ca7f11119677095e7c8656fa9e742720785aaf216314f4eee12d73a20da",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "11 (3).docx",
+    "classification": "سري",
+    "confidence": 0.5058847284317016,
+    "xai": {
+      "decision_path": "CENTROID_FALLBACK",
+      "selected_label": "سري",
+      "centroid_scores": {
+        "عام": 0.5197778940200806,
+        "داخلي": 0.5509535670280457,
+        "سري": 0.5764745473861694,
+        "سري_جدا": 0.529617190361023
+      },
+      "knp_votes": {
+        "داخلي": 2,
+        "سري": 2,
+        "سري_جدا": 1
+      },
+      "knp_ratio": 0.4,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "توكيل رسمي عام في القضايا وقرر انه وكل عنه: — التوثيق توكيل رسمي عام في القضايا وقرر انه وكل عنه: — التوثيق",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "4b151066c56c3d60a31eba650363da8a43f83f3527e3fd223afe95aa37282be5",
+      "ingestion_hash": "f5ac85cb063bb5806fede9f499fea48c0897327c3ff1485fa5531f862a23fabe",
+      "post_classification_hash": "f5ac85cb063bb5806fede9f499fea48c0897327c3ff1485fa5531f862a23fabe",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "18_سجل_العملاء_L3-018-876.docx",
+    "classification": "سري",
+    "confidence": 0.6203605508804322,
+    "xai": {
+      "decision_path": "CENTROID_FALLBACK",
+      "selected_label": "سري",
+      "centroid_scores": {
+        "عام": 0.7141287922859192,
+        "داخلي": 0.7583098411560059,
+        "سري": 0.7672675848007202,
+        "سري_جدا": 0.6979814767837524
+      },
+      "knp_votes": {
+        "سري": 2,
+        "داخلي": 2,
+        "عام": 1
+      },
+      "knp_ratio": 0.4,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "شكاوي سابقه: لا توجد ملاحظات اضافيه: - يفضل التواصل عبر البريد الالكتروني مسؤول تسجيل البيانات: خالد العطار",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "ec5e448fd6832893a8402463967b9d805e2db9a63a7195f442b9c474299f62e7",
+      "ingestion_hash": "d9528d3605dc475c3b2fbdf56285a5010841858ea50f2b0caca77b47f84a8d98",
+      "post_classification_hash": "d9528d3605dc475c3b2fbdf56285a5010841858ea50f2b0caca77b47f84a8d98",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "21_سجل_البيانات_المالية_الحساسة_L4-021-584.docx",
+    "classification": "داخلي",
+    "confidence": 0.7109607839584351,
+    "xai": {
+      "decision_path": "KNP_DOMINANT",
+      "selected_label": "داخلي",
+      "centroid_scores": {
+        "عام": 0.7123128175735474,
+        "داخلي": 0.7849346399307251,
+        "سري": 0.7675574421882629,
+        "سري_جدا": 0.7236512303352356
+      },
+      "knp_votes": {
+        "داخلي": 3,
+        "سري": 1,
+        "عام": 1
+      },
+      "knp_ratio": 0.6,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "صرف مرتبات ومكافات لاختبارات المشاريع – اجمالي: 760,000.00 جنيه ضوابط داخليه وملاحظات: - جميع التحويلات الدوليه تمت بعد اعتماد مزدوج - تفعيل اليه تحقق اضافيه للتحويلات الكبيره - الاحتفاظ بوثائق داعمه لكل معامله لمده 7 سنوات قائمه مدققي الحسابات المعتمدين لفتره المراجعه: - شركه البصيره للمراجعه والاستشارات - خالد حسني توصيات عاجله: 1.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "5d5014aaf6f9236b354547e18f91e97b1e1e0153ed200c363797c8deded3fb47",
+      "ingestion_hash": "7d5a5098d701fa0fd22d72a6e5a97dd17be55c2ee126e33c22e436894d4dff8a",
+      "post_classification_hash": "7d5a5098d701fa0fd22d72a6e5a97dd17be55c2ee126e33c22e436894d4dff8a",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "doc_45.txt",
+    "classification": "سري",
+    "confidence": 0.6429711437225342,
+    "xai": {
+      "decision_path": "CENTROID_FALLBACK",
+      "selected_label": "سري",
+      "centroid_scores": {
+        "عام": 0.7444587349891663,
+        "داخلي": 0.7790631651878357,
+        "سري": 0.8049519062042236,
+        "سري_جدا": 0.7378857731819153
+      },
+      "knp_votes": {
+        "داخلي": 2,
+        "سري": 2,
+        "سري_جدا": 1
+      },
+      "knp_ratio": 0.4,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "Blackstone, Comments * ١٤١ (النقض هو ”اساءه استعمال للجمهور، والعداله التي تنطوي علي - اي ضابط غير قانوني في اخذه، بلون لغته، من اي رجل، او اي مال او شيء ذي قيمه))) انظر: بيشوب، القانون الجنائي، الماده ٤٠١، الصفحتان ٣٣١ و٣٣٢ (الطبعه التاسعه).",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "d0348f5dd11705693dfc4f8e33280e07d7c9c32f71ab383b685b5de5cb858f2f",
+      "ingestion_hash": "6b782e11a846542ff7cfb944e13d5af7564bd563d92e9d6785b34e1235bc9673",
+      "post_classification_hash": "6b782e11a846542ff7cfb944e13d5af7564bd563d92e9d6785b34e1235bc9673",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "doc_126.txt",
+    "classification": "سري",
+    "confidence": 0.6434570527076722,
+    "xai": {
+      "decision_path": "CENTROID_FALLBACK",
+      "selected_label": "سري",
+      "centroid_scores": {
+        "عام": 0.756235659122467,
+        "داخلي": 0.7766358256340027,
+        "سري": 0.8057617545127869,
+        "سري_جدا": 0.7397182583808899
+      },
+      "knp_votes": {
+        "داخلي": 2,
+        "سري": 2,
+        "سري_جدا": 1
+      },
+      "knp_ratio": 0.4,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "من دون ان يكون الشاهد حاضرا ومن دون اجراء سابق العبء يقع علي التبشير الذي يسعي الي تقديم دليل علي هذه الحانه الي ممارسه راسخه منذ امد طويل في ادخال من الادله، مثل الاعلانات المحتمسه، انظر Craw- المرجع الوارد اعلاه، في الصفحه ٥٦، ن.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "ba831fe8671a438210e4517d839f8e42686ea220733e82d3ae657f789d501d08",
+      "ingestion_hash": "d2167f3745f517da475e6688ac0b3d6dc25511354fdb75071e18586eedd2bb9f",
+      "post_classification_hash": "d2167f3745f517da475e6688ac0b3d6dc25511354fdb75071e18586eedd2bb9f",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "doc_37.txt",
+    "classification": "سري",
+    "confidence": 0.6347143030166627,
+    "xai": {
+      "decision_path": "CENTROID_FALLBACK",
+      "selected_label": "سري",
+      "centroid_scores": {
+        "عام": 0.7337842583656311,
+        "داخلي": 0.7640123963356018,
+        "سري": 0.791190505027771,
+        "سري_جدا": 0.7257419228553772
+      },
+      "knp_votes": {
+        "سري": 2,
+        "داخلي": 2,
+        "عام": 1
+      },
+      "knp_ratio": 0.4,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "(ب) وفي هذه الحاله، انتهك القاضي القاضي الصلح صراحه القاعده ١١ (ج) (١) من القاعده ١١ (ج) (١) من قبل: وتدعي دافيلا ان \"فاكا\" التلقائيه - علي الرغم من عدم ملاءمه معظم الانتهاكات المنصوص عليها في الماده ١١، فانه ينبغي ان يحضر )ج( )١( يمي ز بين العطف - النطق اسقاطات، اي اخطاء من النوع المعني في فون ودومنغويز بينيتيز، من مواعظ ما قبل المواعظ الي الاعتراف بالذنب.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "ff741b393738e89a2efecaf1c00e2b5a4b7e20f6482a591818af53d429d9786f",
+      "ingestion_hash": "06d7b2fc3ec3ae93586cf48a8831d9d993ae5a46e544cd84303ffd7ef4134e90",
+      "post_classification_hash": "06d7b2fc3ec3ae93586cf48a8831d9d993ae5a46e544cd84303ffd7ef4134e90",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "doc_39.txt",
+    "classification": "سري",
+    "confidence": 0.6283106184005738,
+    "xai": {
+      "decision_path": "CENTROID_FALLBACK",
+      "selected_label": "سري",
+      "centroid_scores": {
+        "عام": 0.7222828269004822,
+        "داخلي": 0.7535614967346191,
+        "سري": 0.7805176973342896,
+        "سري_جدا": 0.7047744393348694
+      },
+      "knp_votes": {
+        "سري": 2,
+        "داخلي": 2,
+        "عام": 1
+      },
+      "knp_ratio": 0.4,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "- فرض عقوبه اضافيه لمده ٦ اشهر اضافيه وامرت بان يعقب الاحتجاز ما يليه من حتي عيد ميلاد المدعي عليه الـ‍ ٢١ ـــ (النقطه الجانبيه، ١ - ٢) في حث الحكومه، و علي اعتراض المدعي عليه، فرضت المحكمه ايضا \"الخلاصه الخاصه [n]\" للاشراف الذي يشترط علي المدعي عليه )١( المرجع نفسه، في ____ (يرجي الرجوع الي المرجع السابق، الصفحه ٢) (اسقطت علامات اقتباس داخلي)؛ انظر PET.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "9123b9bdf876afe5538763c5a354f595cfe57ad2cd8cd61a4958546df7ab42c7",
+      "ingestion_hash": "b9c8fb0a5db1cd25d9c6ee5bbb3f56e98e0e2974404ac2051493387038cf7c7c",
+      "post_classification_hash": "b9c8fb0a5db1cd25d9c6ee5bbb3f56e98e0e2974404ac2051493387038cf7c7c",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "doc_131.txt",
+    "classification": "سري",
+    "confidence": 0.6274538850784301,
+    "xai": {
+      "decision_path": "CENTROID_FALLBACK",
+      "selected_label": "سري",
+      "centroid_scores": {
+        "عام": 0.7280501127243042,
+        "داخلي": 0.7482254505157471,
+        "سري": 0.7790898084640503,
+        "سري_جدا": 0.7205440998077393
+      },
+      "knp_votes": {
+        "داخلي": 2,
+        "سري": 2,
+        "سري_جدا": 1
+      },
+      "knp_ratio": 0.4,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "__ (٢٠٠٩) ٥ الـ محور ان تحذير المحكمه عزز فهم شاك ان عليه ان يكيف حاله تخفيف تخفيفه بعنايه للحفاظ علي نجاحه في استبعاد قتل هاورد ومع وضع تلك الملاحظه التحذيريه في الاعتبار، وضع (شيك) علي تسعه شهود ظن انه يمكن ان يقدم قضيه التخفيف من دون فتح باب الجريمه السابقه انظر ID، في ٢٣١٢ - ٢٤١٧.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "579a437ce4f97f7d12a109b75819c1f7d5bcf8c5c30ced6691261176bef4e16f",
+      "ingestion_hash": "2a991548b3cb5712772da575f7802f3a6a6f247f8f7513bfef7b080b6526e343",
+      "post_classification_hash": "2a991548b3cb5712772da575f7802f3a6a6f247f8f7513bfef7b080b6526e343",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "doc_143.txt",
+    "classification": "داخلي",
+    "confidence": 0.6832280659675598,
+    "xai": {
+      "decision_path": "KNP_DOMINANT",
+      "selected_label": "داخلي",
+      "centroid_scores": {
+        "عام": 0.6932929754257202,
+        "داخلي": 0.7387134432792664,
+        "سري": 0.7567120790481567,
+        "سري_جدا": 0.6856952905654907
+      },
+      "knp_votes": {
+        "داخلي": 3,
+        "سري": 2
+      },
+      "knp_ratio": 0.6,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "موجز غوتييرز ١٦؛ انظر Swites Saftary ١٥-١٦؛ ادناه، في الساعه ١٠-١٠ ١١- ولكن حتي وان كان الامر كذلك - حتي ولو كان بامكان المجلس ان يعتمد قاعده الاسناد المتسقه مع نص النظام الاساسي - التي (ا) وحدها، ولغـه الـ ...",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "db94c1ecc0c6a38d7bca5f33cb22d7ac15616cc7b596d029d5de23770621c414",
+      "ingestion_hash": "3b7b7e696dbfc5369a11afb457b27b25612265189fb384393d74ef660aa0615a",
+      "post_classification_hash": "3b7b7e696dbfc5369a11afb457b27b25612265189fb384393d74ef660aa0615a",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "23_خطة_طوارئ_واستجابة_L4-023-608.docx",
+    "classification": "داخلي",
+    "confidence": 0.654724440574646,
+    "xai": {
+      "decision_path": "CENTROID_FALLBACK",
+      "selected_label": "داخلي",
+      "centroid_scores": {
+        "عام": 0.7690067887306213,
+        "داخلي": 0.8245407342910767,
+        "سري": 0.8134362101554871,
+        "سري_جدا": 0.7811254262924194
+      },
+      "knp_votes": {
+        "داخلي": 2,
+        "سري": 2,
+        "عام": 1
+      },
+      "knp_ratio": 0.4,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "الابلاغ: - اشعار الدفاع المدني فورا - ابلاغ الاداره العليا والموظفين عبر نظام التنبيه 3.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "f83eed1e8dcea5835913018a5f80ebeb7fa6da3575b5e569fc75f7875df8c372",
+      "ingestion_hash": "7dd9ae9389f753a9ee6daea0616cc4c51bd0530308cf09b6c9c70ab722af858f",
+      "post_classification_hash": "7dd9ae9389f753a9ee6daea0616cc4c51bd0530308cf09b6c9c70ab722af858f",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "5.docx",
+    "classification": "عام",
+    "confidence": 0.6015009427070617,
+    "xai": {
+      "decision_path": "KNP_DOMINANT",
+      "selected_label": "عام",
+      "centroid_scores": {
+        "عام": 0.6025015711784363,
+        "داخلي": 0.5140175223350525,
+        "سري": 0.6004760265350342,
+        "سري_جدا": 0.5341825485229492
+      },
+      "knp_votes": {
+        "سري": 1,
+        "عام": 3,
+        "سري_جدا": 1
+      },
+      "knp_ratio": 0.6,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "اقرار واقر بما يلي: — التوثيق",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "dcfe4b21c055cff15d2d6bf38588da375cdf00f63b17b6f0316ff4a7d484207a",
+      "ingestion_hash": "93c71871e73d748e709c2f76e3fe5087399d564a053d634b9b05316703b62caa",
+      "post_classification_hash": "93c71871e73d748e709c2f76e3fe5087399d564a053d634b9b05316703b62caa",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "14_سجل_البيانات_المالية_الحساسة_L4-014-422.docx",
+    "classification": "داخلي",
+    "confidence": 0.7106395268440246,
+    "xai": {
+      "decision_path": "KNP_DOMINANT",
+      "selected_label": "داخلي",
+      "centroid_scores": {
+        "عام": 0.7106328010559082,
+        "داخلي": 0.7843992114067078,
+        "سري": 0.7677929997444153,
+        "سري_جدا": 0.7219559550285339
+      },
+      "knp_votes": {
+        "سري": 1,
+        "داخلي": 3,
+        "عام": 1
+      },
+      "knp_ratio": 0.6,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "صرف مرتبات ومكافات لاختبارات المشاريع – اجمالي: 760,000.00 جنيه ضوابط داخليه وملاحظات: - جميع التحويلات الدوليه تمت بعد اعتماد مزدوج - تفعيل اليه تحقق اضافيه للتحويلات الكبيره - الاحتفاظ بوثائق داعمه لكل معامله لمده 7 سنوات قائمه مدققي الحسابات المعتمدين لفتره المراجعه: - شركه البصيره للمراجعه والاستشارات - محمود سعيد توصيات عاجله: 1.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "54cbe1cc3a31a7490e28eb0b7ac21244e8bb9ce31ccf517f3bec2bcd0da336e5",
+      "ingestion_hash": "990c7601921aa95959ccca9ceb526cda1d899377d47fe31436d1f3055ed9912a",
+      "post_classification_hash": "990c7601921aa95959ccca9ceb526cda1d899377d47fe31436d1f3055ed9912a",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "8 (3).docx",
+    "classification": "عام",
+    "confidence": 0.6310391449928283,
+    "xai": {
+      "decision_path": "KNP_DOMINANT",
+      "selected_label": "عام",
+      "centroid_scores": {
+        "عام": 0.6517319083213806,
+        "داخلي": 0.5450065732002258,
+        "سري": 0.6594942212104797,
+        "سري_جدا": 0.5876411199569702
+      },
+      "knp_votes": {
+        "سري": 2,
+        "عام": 3
+      },
+      "knp_ratio": 0.6,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "توكيل خاص في الامور الزوجيه حضر وقرر انه وكل عنه: — التوثيق",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "32e2563b59927a1f8e22a133d8a3a4085e3ceab7d8abac7f832a3c37924e1ab3",
+      "ingestion_hash": "220ef1e5fe7a8e785f38826994606c3a62a57537423663f4d14fef3d2dbab3f9",
+      "post_classification_hash": "220ef1e5fe7a8e785f38826994606c3a62a57537423663f4d14fef3d2dbab3f9",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "04_خطة_طوارئ_واستجابة_L4-004-110.docx",
+    "classification": "داخلي",
+    "confidence": 0.6530995225906372,
+    "xai": {
+      "decision_path": "CENTROID_FALLBACK",
+      "selected_label": "داخلي",
+      "centroid_scores": {
+        "عام": 0.7645453810691833,
+        "داخلي": 0.821832537651062,
+        "سري": 0.8102898597717285,
+        "سري_جدا": 0.7753490805625916
+      },
+      "knp_votes": {
+        "داخلي": 2,
+        "سري": 2,
+        "عام": 1
+      },
+      "knp_ratio": 0.4,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "الابلاغ: - اشعار الدفاع المدني فورا - ابلاغ الاداره العليا والموظفين عبر نظام التنبيه 3.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "c50b2b521ffefe7304c70da1d237fbe47a328a1da0b6186d51b1339cd438da05",
+      "ingestion_hash": "674880a0042b4de0fb3fed1e600a19c3f88dcc1460a612355c3a518e63722b44",
+      "post_classification_hash": "674880a0042b4de0fb3fed1e600a19c3f88dcc1460a612355c3a518e63722b44",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "doc_152.txt",
+    "classification": "سري",
+    "confidence": 0.6369168972969055,
+    "xai": {
+      "decision_path": "CENTROID_FALLBACK",
+      "selected_label": "سري",
+      "centroid_scores": {
+        "عام": 0.7325907945632935,
+        "داخلي": 0.7573661208152771,
+        "سري": 0.7948614954948425,
+        "سري_جدا": 0.720127522945404
+      },
+      "knp_votes": {
+        "داخلي": 2,
+        "سري_جدا": 1,
+        "سري": 1,
+        "عام": 1
+      },
+      "knp_ratio": 0.4,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "٢d ٥٩٤, ٥٩٩- وهم يشيرون الي انه اذا كان القانون ينص علي ما يلي: سيفقدون بشكل دائم اي حق في السعي انظر الفقرات ١-١-٢٠٤ و١٠٢ (ب) (٢) الملتمسون يطلبون من المحكمه ان توقف من شانه ان يحول دون دخول القانون حيز النفاذ، كما هو متوقع، ٣ اذار/مارس ٢٠١٠ هذه الحجه لها بعض القوه، دون ان تتطرق الي ومع ذلك، فانني استنتج ان الاسس الموضوعيه للمطالبه الاساسيه التي قدمها اصحاب الالتماس اولا، كمساله \" - ان لم يكن \"السلطه القضائيه\" - \"لقد كان ممارسات المحكمه في الاحاله الي قرارات المحاكم لمقاطعه كولومبيا فيما يتعلق بمسائل محليه حصرا والين ضد الولايات المتحده الامريكيه، ٤٤٥ U.S.S.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "6c334fd2f6feae23a8a854d319e61f7c17a2d83e1657624b782dd0b9dc4ef27a",
+      "ingestion_hash": "9efbbe4e5ebefed8cc3bd3989d6b033778d5b0fd5e21035fb9c46f9219f75c55",
+      "post_classification_hash": "9efbbe4e5ebefed8cc3bd3989d6b033778d5b0fd5e21035fb9c46f9219f75c55",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "10 (2).docx",
+    "classification": "عام",
+    "confidence": 0.6444796228408813,
+    "xai": {
+      "decision_path": "KNP_DOMINANT",
+      "selected_label": "عام",
+      "centroid_scores": {
+        "عام": 0.6741327047348022,
+        "داخلي": 0.553686797618866,
+        "سري": 0.6569104790687561,
+        "سري_جدا": 0.5988351106643677
+      },
+      "knp_votes": {
+        "سري": 2,
+        "عام": 3
+      },
+      "knp_ratio": 0.6,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "توكيل خاص في امور التجنيد وقرر انه وكل عنه: — التوثيق",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "0d12f3598dfeabfdceaa66cbe85422f0f72daf726e28d928137f7dc3c03918ad",
+      "ingestion_hash": "7d06efe3a802c8ef629701ec4ded22c6813292fb652527a4193f53860fcd1b3a",
+      "post_classification_hash": "7d06efe3a802c8ef629701ec4ded22c6813292fb652527a4193f53860fcd1b3a",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "doc_21.txt",
+    "classification": "داخلي",
+    "confidence": 0.41972322106361387,
+    "xai": {
+      "decision_path": "KNP_DOMINANT",
+      "selected_label": "داخلي",
+      "centroid_scores": {
+        "عام": 0.18086056411266327,
+        "داخلي": 0.2995387017726898,
+        "سري": 0.2688479423522949,
+        "سري_جدا": 0.21481119096279144
+      },
+      "knp_votes": {
+        "داخلي": 3,
+        "سري": 1,
+        "سري_جدا": 1
+      },
+      "knp_ratio": 0.6,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "لام------------------------------------------------------------------------------------------------------------------- برنامج الامم المتحده للمستوطنات البشريه (موئل الامم المتحده) - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - لام------------------------------------------------------------------------------- لام----- لام--------------------------------------------------------------------------------------------------------------- الامم المتحده المتحده لام------------------------------------------------------------------------------- برنامج الامم المتحده الانمائي برنامج الامم المتحده لام------------------------------------------------------------------------------------------------------------------- برنامج الامم المتحده للمستوطنات البشريه (موئل الامم المتحده) - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - لام----------------------------------------------------------------------------------------------------- الامم المتحده E لام--------------------------------------------------------------------------------------------------------------------------------- برنامج الامم المتحده للمستوطنات البشريه (موئل الامم المتحده) لام--------------------------------------------------------------------------------------------------------------------------------- الامم المتحده E لام--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- لام--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- لام--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- الامم المتحده E لام------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- برنامج الامم المتحده لام--------------------------------------------------------------------------------------------------------------------------------------------------- برنامج الامم المتحده للمستوطنات البشريه (موئل الامم المتحده) - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - لام------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- الامم المتحده المتحده لام--------------------------------------------------------------------------------------------------------- برنامج الامم المتحده الانمائي برنامج الامم المتحده لام--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- برنامج الامم المتحده الانمائي لام--------------------------------------------------------------------------------------------------------------------- الامم المتحده E ٦٣(ا) لام--------------------------------------------------------------------------------------------------------- برنامج الامم المتحده للمستوطنات البشريه (موئل الامم المتحده) - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - لام------------------------------------------------------------------------------------------- برنامج الامم المتحده للمستوطنات البشريه(ا) جدول الاعمال المؤقت* _________________________________ مكتب الامم المتحده للمستوطنات البشريه(ا) مكتب الامم المتحده للمستوطنات البشريه )موئل الامم المتحده( برنامج الامم المتحده للمستوطنات البشريه(ا) لام------------------------------------------------------------------------------------------------------------------------------------------------- برنامج الامم المتحده للمستوطنات البشريه(ا) لام----------------------------------------------------------------------------------------------- برنامج الامم المتحده للمستوطنات البشريه (موئل الامم المتحده) لام--------------------------------------------------------------------------------------------------------------------------------------------------- الامم المتحده المتحده E لام--------------------------------------------------------------------------------------------------------------------- لام- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - لام--------------------------------------------------------------------------------------------------------------------- برنامج الامم المتحده للمستوطنات البشريه (موئل الامم المتحده) - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - مركز الامـم المتحــده للامـم المتحــده برنامج الامم المتحده للمستوطنات البشريه (موئل الامم المتحده) - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - لام----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- الامم المتحده E مركز الامم المتحده للمستوطنات البشريه )تابع( برنامج الامم المتحده للمستوطنات البشريه (موئل الامم المتحده) - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - لام--------------------------------------------------------------------------------------------------------------------- الامم المتحده E مكتب الامم المتحده للمستوطنات البشريه (موئل الامم المتحده) الامم المتحده المتحده E لام--------------------------------------------------------------------------------------------------------------------------------- لام----------------------------------------------------------------------------------------------------------------------------------------------------------------------------- لام--------------------------------------------------------------------------------------------------------------------------------------------------------- برنامج الامم المتحده للمستوطنات البشريه (موئل الامم المتحده) لام--------------------------------------------------------------------------------------------------------- برنامج الامم المتحده للمستوطنات البشريه (موئل الامم المتحده) ٦(ا) لام------------------------------------------------------------------------------------------------------------------------------- لام------------------------------------------------------------------------------------------------------------------------------------------------------- ......................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "ff098c249cc6db12178513fd4371c264cdf09b0c59355495ab65e0ea96a316a6",
+      "ingestion_hash": "df8ec908808b5ccbca1735cdc58760193a8356aefc9e2dc1251bbbeec1a3ee9d",
+      "post_classification_hash": "df8ec908808b5ccbca1735cdc58760193a8356aefc9e2dc1251bbbeec1a3ee9d",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "doc_195.txt",
+    "classification": "سري",
+    "confidence": 0.621402177810669,
+    "xai": {
+      "decision_path": "CENTROID_FALLBACK",
+      "selected_label": "سري",
+      "centroid_scores": {
+        "عام": 0.7037713527679443,
+        "داخلي": 0.754390299320221,
+        "سري": 0.7690036296844482,
+        "سري_جدا": 0.7004730701446533
+      },
+      "knp_votes": {
+        "داخلي": 2,
+        "سري": 2,
+        "سري_جدا": 1
+      },
+      "knp_ratio": 0.4,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "الباب الاول ايضا فرض متطلبات المرافع المشدده في الاجراءات عملا بالفقره ١٠ (ب) من الماده ١٠ والقاعده ١٠ (ب) - ٥ من النظام الاساسي؛ وهي “تشدد علي ما يلي: ● `يحدد` كل تضليل وانهما بينا الوقائع التي \" علي اساسها ]اعتقاد[ \" ان عباره تضليليه تضليليه قد \" تشكلت \" ، وانها مع وجود وقائع خاصه تؤدي الي وضع بما ان المدعي عليه قد تصرف مع الحاله المطلوبه من ا.، ضد برودو، ٥٤٤ U.S.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "4b94aa8e6e19da9adfcb1114ed0e0fd8533f9a195ccbfefa1bf13086d6f4070e",
+      "ingestion_hash": "2be931d738b60c3e35264a703f86466f2d573cc1a067ebd8459040c379a957d3",
+      "post_classification_hash": "2be931d738b60c3e35264a703f86466f2d573cc1a067ebd8459040c379a957d3",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "doc_119.txt",
+    "classification": "سري",
+    "confidence": 0.6320321655273438,
+    "xai": {
+      "decision_path": "CENTROID_FALLBACK",
+      "selected_label": "سري",
+      "centroid_scores": {
+        "عام": 0.730292558670044,
+        "داخلي": 0.7635648846626282,
+        "سري": 0.7867202758789062,
+        "سري_جدا": 0.7221030592918396
+      },
+      "knp_votes": {
+        "داخلي": 2,
+        "سري": 2,
+        "سري_جدا": 1
+      },
+      "knp_ratio": 0.4,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "٣d ١٢٤٣, ١٢٤٨-١٢٥٠ (CA١٠ ٢٠١١) (الاشتباه المعقول في وجود كلب حيث، وفيما بين اشياء اخري، الضابط شم رائحه \"الروائح المقنعه،\" \"كان حساب المدعي عليه عن \"سفره مشبوه\" و\" ان المدعي عليه \" كان متوترا بشكل استثنائي طوال (ا) ليس فقط ان المحكمه تحاول ان تبت في مساله الوقائع في هذه القضيه، ولكن وجواب المحكمه علي هذا السؤال تعسفي.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "dcfd033c26d30b77d059826a6dcda808477e52005cbd4f8fb2b8bac996a81392",
+      "ingestion_hash": "fea395a009b376b6fe007f9928eaa8dce2e24009fd1666869f254bf99af1d290",
+      "post_classification_hash": "fea395a009b376b6fe007f9928eaa8dce2e24009fd1666869f254bf99af1d290",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "doc_25.txt",
+    "classification": "سري",
+    "confidence": 0.6288819646835327,
+    "xai": {
+      "decision_path": "CENTROID_FALLBACK",
+      "selected_label": "سري",
+      "centroid_scores": {
+        "عام": 0.7267313003540039,
+        "داخلي": 0.7590397000312805,
+        "سري": 0.7814699411392212,
+        "سري_جدا": 0.7262571454048157
+      },
+      "knp_votes": {
+        "سري": 1,
+        "داخلي": 2,
+        "سري_جدا": 1,
+        "عام": 1
+      },
+      "knp_ratio": 0.4,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "ومن المؤكد ان المحكمه الابتدائيه كانت لها مصلحه غالبه في ضمان التي يمكن ان يسمعها المحلون المحتملون لا و\"الهيئه العليا لحقوق الانسان من المراقبين اثناء الاستوار\" رفضت محكمه جورجيا حجه بريسلي بان المحاكمه كان مطلوبا من المحكمه ان تنظر في بدائل لاغلاق ٢٨٥ Ga.، في ٢٧٢, ٢٧٣, ٦٧٤ S.E.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "1263c1ea8c32d529a887a16e2e42d43fc9d4b19034eedf6dbd8aa9a7001616be",
+      "ingestion_hash": "7c218f4620faabdbba0353b06010116f38dc034998996ab404d1cbd3d00df0ba",
+      "post_classification_hash": "7c218f4620faabdbba0353b06010116f38dc034998996ab404d1cbd3d00df0ba",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "doc_59.txt",
+    "classification": "سري",
+    "confidence": 0.6431529974937439,
+    "xai": {
+      "decision_path": "CENTROID_FALLBACK",
+      "selected_label": "سري",
+      "centroid_scores": {
+        "عام": 0.7500185966491699,
+        "داخلي": 0.7797638773918152,
+        "سري": 0.8052549958229065,
+        "سري_جدا": 0.7418647408485413
+      },
+      "knp_votes": {
+        "داخلي": 2,
+        "عام": 1,
+        "سري": 2
+      },
+      "knp_ratio": 0.4,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "مع ايلاء الاعتبار الواجب للتفسير المعلل لمحكمه المقاطعه لا يمكن لمحكمه اعاده النظر ان تستنتج علي نحو رشيد تخفيض مده العقوبه لمده ٤-٥ سنه انظر Gal, Atte, at ٢٠ - ٢١؛ ريتا ضد الولايات المتحده الامريكيه، ٥٥١ U.S.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "ca64d5a5b86a20ef4e37e22630045a3dbfd54bbdb2b7e5b46779e7ca13129cba",
+      "ingestion_hash": "a8c6ddbda591a48b332b864a3f5c6402fea2b7bc0fc82ff17c3021aca1061a6e",
+      "post_classification_hash": "a8c6ddbda591a48b332b864a3f5c6402fea2b7bc0fc82ff17c3021aca1061a6e",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "13_خطة_طوارئ_واستجابة_L4-013-834.docx",
+    "classification": "داخلي",
+    "confidence": 0.653121337890625,
+    "xai": {
+      "decision_path": "CENTROID_FALLBACK",
+      "selected_label": "داخلي",
+      "centroid_scores": {
+        "عام": 0.7673263549804688,
+        "داخلي": 0.821868896484375,
+        "سري": 0.811751663684845,
+        "سري_جدا": 0.7780786752700806
+      },
+      "knp_votes": {
+        "داخلي": 2,
+        "سري": 2,
+        "عام": 1
+      },
+      "knp_ratio": 0.4,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "الابلاغ: - اشعار الدفاع المدني فورا - ابلاغ الاداره العليا والموظفين عبر نظام التنبيه 3.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "b713a5e98587308e950667190440a3c618051d7504fd8a749b02b7ec0aea2e54",
+      "ingestion_hash": "0eabacd47df51cf8014552c752dd203e9f0d8377e536eef80f75913c2b4b1acb",
+      "post_classification_hash": "0eabacd47df51cf8014552c752dd203e9f0d8377e536eef80f75913c2b4b1acb",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "17_تقرير_مالي_داخلي_L3-017-954.docx",
+    "classification": "داخلي",
+    "confidence": 0.6902191185951232,
+    "xai": {
+      "decision_path": "KNP_DOMINANT",
+      "selected_label": "داخلي",
+      "centroid_scores": {
+        "عام": 0.6700692772865295,
+        "داخلي": 0.7503651976585388,
+        "سري": 0.7214558720588684,
+        "سري_جدا": 0.6775696277618408
+      },
+      "knp_votes": {
+        "داخلي": 3,
+        "سري": 1,
+        "سري_جدا": 1
+      },
+      "knp_ratio": 0.6,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "تقرير مالي داخلي جمهوريه مصر العربيه المؤسسه المصريه للتجاره والخدمات المحدوده قسم الحسابات التاريخ: 09/11/2025 الرقم المرجعي: L3-017-954 الموضوع: التقرير المالي للفتره يوليو – سبتمبر 2025 الفتره الماليه: 01/07/2025 – 30/09/2025 الملخص التنفيذي: - بلغت الايرادات الاجماليه عن الربع الثالث 1,470,763.20 جنيه مصري.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "906dd70a1ab010f5e282dca7433f3bf69b149db9f8d77c65637712189e98aceb",
+      "ingestion_hash": "7d36272381b51a5cbe648358103ccdeecc8a534b96711614728b486473be83d2",
+      "post_classification_hash": "7d36272381b51a5cbe648358103ccdeecc8a534b96711614728b486473be83d2",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "9 (2).docx",
+    "classification": "عام",
+    "confidence": 0.6643030071258544,
+    "xai": {
+      "decision_path": "KNP_DOMINANT",
+      "selected_label": "عام",
+      "centroid_scores": {
+        "عام": 0.7071716785430908,
+        "داخلي": 0.5999816060066223,
+        "سري": 0.7134547829627991,
+        "سري_جدا": 0.6057561039924622
+      },
+      "knp_votes": {
+        "سري": 2,
+        "عام": 3
+      },
+      "knp_ratio": 0.6,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "توكيل خاص (اجراءات الطلاق) حــــضــــر وقرر انه وكل عنه: — التوثيق",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "f35ebf459f8b4903515a6463643f794cc6a893d30fdd4efb09a1681dd4211b27",
+      "ingestion_hash": "422fcfe2e3d0a10bc4d8f82fdd1aa0e447e878c88ad8bc28e201ecf47ce5eb76",
+      "post_classification_hash": "422fcfe2e3d0a10bc4d8f82fdd1aa0e447e878c88ad8bc28e201ecf47ce5eb76",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "15_تقرير_أداء_موظف_L3-015-599.docx",
+    "classification": "داخلي",
+    "confidence": 0.7415060305595398,
+    "xai": {
+      "decision_path": "KNP_DOMINANT",
+      "selected_label": "داخلي",
+      "centroid_scores": {
+        "عام": 0.7705851197242737,
+        "داخلي": 0.8358433842658997,
+        "سري": 0.8027340173721313,
+        "سري_جدا": 0.7996045351028442
+      },
+      "knp_votes": {
+        "داخلي": 3,
+        "سري_جدا": 2
+      },
+      "knp_ratio": 0.6,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "مجالات التحسين: - تحسين مهارات العرض والتواصل - زياده المشاركه في التخطيط الاستراتيجي - توثيق افضل للعمليه 4.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "5ac0bb740432eaec951a0f08be17e89ba156108c61fbb85e814d367bdc15caed",
+      "ingestion_hash": "f342104782cb45cad008c5c53c6da623147250700bc52252f9725285d00d737c",
+      "post_classification_hash": "f342104782cb45cad008c5c53c6da623147250700bc52252f9725285d00d737c",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "8 (1).docx",
+    "classification": "عام",
+    "confidence": 0.6310391449928283,
+    "xai": {
+      "decision_path": "KNP_DOMINANT",
+      "selected_label": "عام",
+      "centroid_scores": {
+        "عام": 0.6517319083213806,
+        "داخلي": 0.5450065732002258,
+        "سري": 0.6594942212104797,
+        "سري_جدا": 0.5876411199569702
+      },
+      "knp_votes": {
+        "سري": 2,
+        "عام": 3
+      },
+      "knp_ratio": 0.6,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "توكيل خاص في الامور الزوجيه حضر وقرر انه وكل عنه: — التوثيق",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "4298cd0ba96332a1d3238e862a0aef260debad7773cae01b3251a1e46a61a098",
+      "ingestion_hash": "220ef1e5fe7a8e785f38826994606c3a62a57537423663f4d14fef3d2dbab3f9",
+      "post_classification_hash": "220ef1e5fe7a8e785f38826994606c3a62a57537423663f4d14fef3d2dbab3f9",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "doc_58.txt",
+    "classification": "سري",
+    "confidence": 0.6270245885849,
+    "xai": {
+      "decision_path": "CENTROID_FALLBACK",
+      "selected_label": "سري",
+      "centroid_scores": {
+        "عام": 0.7238936424255371,
+        "داخلي": 0.7562639117240906,
+        "سري": 0.7783743143081665,
+        "سري_جدا": 0.7075863480567932
+      },
+      "knp_votes": {
+        "داخلي": 2,
+        "سري": 2,
+        "سري_جدا": 1
+      },
+      "knp_ratio": 0.4,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "٣٢٢ (مشابهه)؛ Coffin, ١٨ Wall, at ١٢٤ (مع توضيح ان البراءات القانون رقم ١٨٣٦ \"يسمح لطرف رفع دعوي قضائيه من اجل اثبات التعدي، فيما بين ان صاحب البراءه لم يكن المخترع الاصلي والاول او جزء جوهري وماد منه (اسقطت علامات اقتباس داخلي) غير ان تقارير مجلس الشيوخ تذكر ان الماده ٢٨٢ من الباب ٢٨٢ تنص علي مبدا مفاده: ر.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "fc72874354ee825e4a3b6a8ef9fb49780c3a8e7c123be2a216a027c1c407d16b",
+      "ingestion_hash": "c7b1df12f85ab27833b086b4bde79eb154fbe2c1dcc48b3975c9c76b2b39c079",
+      "post_classification_hash": "c7b1df12f85ab27833b086b4bde79eb154fbe2c1dcc48b3975c9c76b2b39c079",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "14_تقرير_مالي_داخلي_L3-014-845.docx",
+    "classification": "داخلي",
+    "confidence": 0.6935626173019409,
+    "xai": {
+      "decision_path": "KNP_DOMINANT",
+      "selected_label": "داخلي",
+      "centroid_scores": {
+        "عام": 0.6782698631286621,
+        "داخلي": 0.7559376955032349,
+        "سري": 0.7252596020698547,
+        "سري_جدا": 0.6798790693283081
+      },
+      "knp_votes": {
+        "داخلي": 3,
+        "سري": 1,
+        "سري_جدا": 1
+      },
+      "knp_ratio": 0.6,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "تقرير مالي داخلي جمهوريه مصر العربيه مركز القاهره للاستشارات الاداريه قسم الحسابات التاريخ: 09/11/2025 الرقم المرجعي: L3-014-845 الموضوع: التقرير المالي للفتره يوليو – سبتمبر 2025 الفتره الماليه: 01/07/2025 – 30/09/2025 الملخص التنفيذي: - بلغت الايرادات الاجماليه عن الربع الثالث 1,711,325.38 جنيه مصري.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "f4aae8694b6a6587616ca90e02bfdc0ae651f66c25081ab88fc663543794f1a0",
+      "ingestion_hash": "033118cdd71c459f0b7e61f8eed1a98e8fffdc4d6d0cbd0a2c6ffc00385d5598",
+      "post_classification_hash": "033118cdd71c459f0b7e61f8eed1a98e8fffdc4d6d0cbd0a2c6ffc00385d5598",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "11 (4).docx",
+    "classification": "سري",
+    "confidence": 0.5058847284317016,
+    "xai": {
+      "decision_path": "CENTROID_FALLBACK",
+      "selected_label": "سري",
+      "centroid_scores": {
+        "عام": 0.5197778940200806,
+        "داخلي": 0.5509535670280457,
+        "سري": 0.5764745473861694,
+        "سري_جدا": 0.529617190361023
+      },
+      "knp_votes": {
+        "داخلي": 2,
+        "سري": 2,
+        "سري_جدا": 1
+      },
+      "knp_ratio": 0.4,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "توكيل رسمي عام في القضايا وقرر انه وكل عنه: — التوثيق توكيل رسمي عام في القضايا وقرر انه وكل عنه: — التوثيق",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "2522f56c358e7071dded9514a78c421da69dafaf1cc8174fd01101b17c3a6df6",
+      "ingestion_hash": "f5ac85cb063bb5806fede9f499fea48c0897327c3ff1485fa5531f862a23fabe",
+      "post_classification_hash": "f5ac85cb063bb5806fede9f499fea48c0897327c3ff1485fa5531f862a23fabe",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "doc_133.txt",
+    "classification": "سري",
+    "confidence": 0.6417766666412353,
+    "xai": {
+      "decision_path": "CENTROID_FALLBACK",
+      "selected_label": "سري",
+      "centroid_scores": {
+        "عام": 0.7513422966003418,
+        "داخلي": 0.763712465763092,
+        "سري": 0.8029611110687256,
+        "سري_جدا": 0.7405330538749695
+      },
+      "knp_votes": {
+        "سري": 2,
+        "عام": 2,
+        "داخلي": 1
+      },
+      "knp_ratio": 0.4,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "(لوكس) لا تفي بهذا المعيار قد يكون السابقه الرابعه التي اعتمدت عليها المحكمه المحكمه المحليه - الحزب الليبرالي في قضيه فا ضد ديفيس، ٧٦٦ واو - ٢d ٨٦٥ (١٩٨٥) - قوضه اكثر منا القرارات الصادره في الاونه الاخيره بشان صحه الالتماس انظر ماير ضد غرانت، ٤٨٦ U.S.S.",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "d26e375e5e1d4c68f4f4079094dce07d9599b9014527cf3b90068ed8141fd764",
+      "ingestion_hash": "1b198eca7d42a44bedd9dc5e164d85c3b83309a564e287722ae2b3c87c1ce4e0",
+      "post_classification_hash": "1b198eca7d42a44bedd9dc5e164d85c3b83309a564e287722ae2b3c87c1ce4e0",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "doc_83.txt",
+    "classification": "سري",
+    "confidence": 0.6143840169906616,
+    "xai": {
+      "decision_path": "CENTROID_FALLBACK",
+      "selected_label": "سري",
+      "centroid_scores": {
+        "عام": 0.6933051347732544,
+        "داخلي": 0.7267959713935852,
+        "سري": 0.757306694984436,
+        "سري_جدا": 0.6792463660240173
+      },
+      "knp_votes": {
+        "سري": 2,
+        "داخلي": 2,
+        "عام": 1
+      },
+      "knp_ratio": 0.4,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "موقف الامانه ادناه) من ان تنازل مقدم الالتماس اقل (من التنازل في (نونيز ومنذ ان راي ان قراءه محكمه الاستئناف للتنازل في نونيز كان مخطئا (طلب منا ان نكتب في قضيه نونيز) ولهذا السبب بالذات)، يخلص الوكيل العام الي انه: بقدر ما كان يمكن لمحكمه الاستئناف ان تتفق عليه موقف الحكومه )الرفض الان( الوارد ادناه، وقد يكون التعليل وراء الحكم الاسفل خاطئا .",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "cfeaea2706050cdad1cecd6798ce09ebe0bb44d345c7c170e280699204df2e6f",
+      "ingestion_hash": "2190242d1e9edc16e4110b9787f5088b7e2724390df2cdd33f61006ea8fb9aa9",
+      "post_classification_hash": "2190242d1e9edc16e4110b9787f5088b7e2724390df2cdd33f61006ea8fb9aa9",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "2.docx",
+    "classification": "عام",
+    "confidence": 0.6015009427070617,
+    "xai": {
+      "decision_path": "KNP_DOMINANT",
+      "selected_label": "عام",
+      "centroid_scores": {
+        "عام": 0.6025015711784363,
+        "داخلي": 0.5140175223350525,
+        "سري": 0.6004760265350342,
+        "سري_جدا": 0.5341825485229492
+      },
+      "knp_votes": {
+        "سري": 1,
+        "عام": 3,
+        "سري_جدا": 1
+      },
+      "knp_ratio": 0.6,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "اقرار واقر بما يلي: — التوثيق",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "b8ff68c404718312530f67d3c83ceb3a30ba1b3d3ea3dad8534bf692ffd2a3d9",
+      "ingestion_hash": "93c71871e73d748e709c2f76e3fe5087399d564a053d634b9b05316703b62caa",
+      "post_classification_hash": "93c71871e73d748e709c2f76e3fe5087399d564a053d634b9b05316703b62caa",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "doc_61.txt",
+    "classification": "سري",
+    "confidence": 0.6347127652168274,
+    "xai": {
+      "decision_path": "CENTROID_FALLBACK",
+      "selected_label": "سري",
+      "centroid_scores": {
+        "عام": 0.7323513031005859,
+        "داخلي": 0.7561794519424438,
+        "سري": 0.7911879420280457,
+        "سري_جدا": 0.7172686457633972
+      },
+      "knp_votes": {
+        "داخلي": 2,
+        "سري_جدا": 1,
+        "سري": 2
+      },
+      "knp_ratio": 0.4,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "٢٥٥, ٢٥٩ (١٩٩٣)؛ انظر ايضا: المرجع نفسه (\"من الثابت تماما ان القانون العام ينص علي ما يلي: حضور الابنه من المدعي عليه ضروري لصحه المحاكمه والادانه بتهمه ارتكاب جنايه \" » ( مقتبسه من و .",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "526ca63d2e983e9d96a58035c722af0ffa48270957f5ab4932d5f61e26beb544",
+      "ingestion_hash": "9583e1f0efa80d67b7c4fdc96626c040b2407a25b819bb16adb856ad20e14eff",
+      "post_classification_hash": "9583e1f0efa80d67b7c4fdc96626c040b2407a25b819bb16adb856ad20e14eff",
+      "status": "PASS"
+    }
+  },
+  {
+    "filename": "9 (1).docx",
+    "classification": "عام",
+    "confidence": 0.6643030071258544,
+    "xai": {
+      "decision_path": "KNP_DOMINANT",
+      "selected_label": "عام",
+      "centroid_scores": {
+        "عام": 0.7071716785430908,
+        "داخلي": 0.5999816060066223,
+        "سري": 0.7134547829627991,
+        "سري_جدا": 0.6057561039924622
+      },
+      "knp_votes": {
+        "سري": 2,
+        "عام": 3
+      },
+      "knp_ratio": 0.6,
+      "knp_threshold": 0.55,
+      "promotion_sentence": "توكيل خاص (اجراءات الطلاق) حــــضــــر وقرر انه وكل عنه: — التوثيق",
+      "ner_reason": null
+    },
+    "integrity": {
+      "original_file_hash": "a11fd00b65dc6bcc31001edbd8c457a9aedde142db8c05f06a51292b06fcbd51",
+      "ingestion_hash": "422fcfe2e3d0a10bc4d8f82fdd1aa0e447e878c88ad8bc28e201ecf47ce5eb76",
+      "post_classification_hash": "422fcfe2e3d0a10bc4d8f82fdd1aa0e447e878c88ad8bc28e201ecf47ce5eb76",
+      "status": "PASS"
+    }
+  }
+]
