@@ -72,7 +72,7 @@ Notebook: `translation_pipeline.ipynb`
 * Integrated confidence thresholds
 * Designed for human review escalation
 
-Notebook: `02_classification.ipynb`
+
 
 ---
 
@@ -101,7 +101,6 @@ Notebook: `02_classification.ipynb`
 * Uses cosine similarity, BLEU, ROUGE
 * Ensures synthetic data does not replicate templates
 
-Notebook: `fake_data_evaluation.ipynb`
 
 ---
 
@@ -116,7 +115,7 @@ Notebook: `fake_data_evaluation.ipynb`
 
 ## 🧪 Evaluation Strategy
 
-* Classification accuracy and confidence analysis
+* stablity metrics and confidence analysis
 * Template similarity checks for synthetic data
 * Explainability sanity checks
 * Manual validation for sensitive documents
@@ -133,11 +132,8 @@ This system was developed as part of a **Bachelor’s thesis** focusing on:
 
 ---
 
-## ⚠️ Disclaimer
-
-This project is for **research and educational purposes only**.
 
 
----
+
 
 
